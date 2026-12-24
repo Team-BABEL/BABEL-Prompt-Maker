@@ -144,7 +144,7 @@ BABEL complements existing generative AI tools and workflows rather than attempt
 5. Configure the language model within BABEL.
 6. Select a generation profile and begin authoring prompts.
 
-The 2.2.1 installer and SHA-256 checksum will be available after the release is published.
+The 2.2.1 installer and SHA-256 checksum are available on the Releases page to users with access to this private repository.
 
 ## Current Release
 
