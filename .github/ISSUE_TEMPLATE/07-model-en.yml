@@ -53,10 +53,10 @@ body:
   attributes:
     label: Engine operation
     options:
+    - Not tested
     - Works
     - Partially works
     - Does not work
-    - Not tested
   validations:
     required: true
 - type: dropdown
@@ -64,10 +64,10 @@ body:
   attributes:
     label: N2P operation
     options:
+    - Not tested
     - Works
     - Partially works
     - Does not work
-    - Not tested
   validations:
     required: true
 - type: dropdown
@@ -75,10 +75,10 @@ body:
   attributes:
     label: P2P operation
     options:
+    - Not tested
     - Works
     - Partially works
     - Does not work
-    - Not tested
   validations:
     required: true
 - type: textarea

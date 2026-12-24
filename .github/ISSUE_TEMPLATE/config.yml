@@ -2,19 +2,8 @@ blank_issues_enabled: true
 contact_links:
 - name: 질문 및 답변 / Questions and answers
   url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/discussions
-  about: 사용법 질문은 토론을 이용하세요. / Use Discussions for usage questions.
+  about: 사용법은 토론, 모델·하드웨어 호환성은 위 전용 양식을 이용하세요. / Use Discussions for questions and the forms above for compatibility
+    reports.
 - name: 사용자 가이드 / User guide
   url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/blob/main/USER_GUIDE.md
   about: 한국어 가이드에서 English 링크로 영문 가이드를 열 수 있습니다. / The guide links to its English version.
-- name: 언어 모델 호환성 제보
-  url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new?template=03-model-ko.yml
-  about: 전용 한국어 양식 / Korean model report
-- name: Model Compatibility Report
-  url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new?template=07-model-en.yml
-  about: Dedicated English model report
-- name: 하드웨어 호환성 제보
-  url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new?template=04-hardware-ko.yml
-  about: 전용 한국어 양식 / Korean hardware report
-- name: Hardware Compatibility Report
-  url: https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new?template=08-hardware-en.yml
-  about: Dedicated English hardware report

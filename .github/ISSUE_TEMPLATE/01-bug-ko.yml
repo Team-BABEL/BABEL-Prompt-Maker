@@ -37,9 +37,9 @@ body:
   attributes:
     label: 변환 모드
     options:
+    - 모름 / 해당 없음
     - N2P
     - P2P
-    - 모름 / 해당 없음
 - type: textarea
   id: problem
   attributes:

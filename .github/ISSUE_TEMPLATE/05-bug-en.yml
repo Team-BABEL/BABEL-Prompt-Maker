@@ -38,9 +38,9 @@ body:
   attributes:
     label: Conversion mode
     options:
+    - Unknown / not applicable
     - N2P
     - P2P
-    - Unknown / not applicable
 - type: textarea
   id: problem
   attributes:
