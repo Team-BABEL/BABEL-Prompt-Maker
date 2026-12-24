@@ -1,0 +1,14 @@
+{
+  "generator_id": "flux",
+  "profile_id": "flux_1_schnell",
+  "examples": [
+    {
+      "id": "positive_01",
+      "input_ko": "해 뜰 무렵 조용한 해변에 파란 보트 한 척.",
+      "options": {},
+      "expected_english": "A single blue boat on a quiet beach at sunrise.",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

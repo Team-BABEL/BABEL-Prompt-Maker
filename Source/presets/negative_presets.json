@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0-proposal",
+  "kind": "negative",
+  "default_id": "none",
+  "presets": [
+    {
+      "id": "none",
+      "name_ko": "미적용",
+      "description_ko": "프리셋을 추가하지 않습니다.",
+      "fragments": []
+    },
+    {
+      "id": "basic_quality",
+      "name_ko": "기본 품질 저하 방지",
+      "description_ko": "심한 압축과 이미지 손상 등 품질 저하를 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "low resolution",
+            "pixelation",
+            "severe compression artifacts",
+            "corrupted textures",
+            "image artifacts"
+          ],
+          "natural_language": "low resolution, pixelation, severe compression artifacts, corrupted textures, and image artifacts"
+        }
+      ]
+    },
+    {
+      "id": "anti_cgi",
+      "name_ko": "CG 질감 억제",
+      "description_ko": "렌더링이나 플라스틱처럼 보이는 인공적인 질감을 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "CGI",
+            "3D render",
+            "plastic appearance",
+            "waxy textures",
+            "game engine aesthetics"
+          ],
+          "natural_language": "CGI, 3D rendering, plastic appearance, waxy textures, and game engine aesthetics"
+        }
+      ]
+    },
+    {
+      "id": "anti_artificial_face_skin",
+      "name_ko": "인공적인 얼굴·피부 억제",
+      "description_ko": "인물의 지나치게 매끈하거나 인형 같은 얼굴과 피부를 억제합니다.",
+      "fragments": [
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "airbrushed skin",
+            "porcelain skin",
+            "excessive skin smoothing",
+            "doll-like face",
+            "artificial skin gloss"
+          ],
+          "natural_language": "airbrushed or porcelain skin, excessive skin smoothing, a doll-like face, and artificial skin gloss"
+        }
+      ]
+    },
+    {
+      "id": "anti_anatomy_errors",
+      "name_ko": "신체 구조 오류 방지",
+      "description_ko": "인물의 손가락과 팔다리 구조 오류를 억제합니다.",
+      "fragments": [
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "malformed hands",
+            "extra digits",
+            "missing digits",
+            "fused fingers",
+            "duplicated limbs",
+            "dislocated joints"
+          ],
+          "natural_language": "malformed hands, extra or missing digits, fused fingers, duplicated limbs, and dislocated joints"
+        }
+      ]
+    },
+    {
+      "id": "anti_retouching",
+      "name_ko": "과도한 보정 억제",
+      "description_ko": "미용 필터와 지나친 선명도·채도 보정을 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "beauty filter",
+            "excessive retouching",
+            "excessive sharpening",
+            "oversaturation",
+            "exaggerated HDR"
+          ],
+          "natural_language": "beauty filters, excessive retouching or sharpening, oversaturation, and exaggerated HDR"
+        }
+      ]
+    },
+    {
+      "id": "anti_anime",
+      "name_ko": "애니메이션 스타일 억제",
+      "description_ko": "애니메이션·만화·일러스트 스타일을 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "anime",
+            "manga",
+            "cartoon",
+            "illustration",
+            "cel shading",
+            "line art"
+          ],
+          "natural_language": "anime, manga, cartoon, illustration, cel shading, and line art"
+        }
+      ]
+    },
+    {
+      "id": "anti_realism",
+      "name_ko": "실사 스타일 억제",
+      "description_ko": "애니메이션 등에서 사진 같은 실사 표현을 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "photorealistic",
+            "hyperrealistic",
+            "live-action",
+            "real-life photography",
+            "photographic rendering"
+          ],
+          "natural_language": "photorealistic or hyperrealistic imagery, live-action, real-life photography, and photographic rendering"
+        },
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "realistic skin pores",
+            "photographic skin texture"
+          ],
+          "natural_language": "realistic skin pores and photographic skin texture"
+        }
+      ]
+    },
+    {
+      "id": "realism_protection",
+      "name_ko": "실사 생성용 종합 보정",
+      "description_ko": "실사 생성 시 품질 저하, CG·보정·애니메이션 질감과 인물 구조 오류를 함께 억제합니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "severe compression artifacts",
+            "CGI",
+            "3D render",
+            "plastic appearance",
+            "excessive retouching",
+            "anime",
+            "manga",
+            "cartoon",
+            "illustration",
+            "cel shading",
+            "line art"
+          ],
+          "natural_language": "severe compression artifacts, CGI, 3D rendering, plastic appearance, excessive retouching, anime, manga, cartoon, illustration, cel shading, and line art"
+        },
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "excessive skin smoothing",
+            "doll-like face",
+            "malformed hands",
+            "extra digits",
+            "fused fingers",
+            "duplicated limbs"
+          ],
+          "natural_language": "excessive skin smoothing, a doll-like face, malformed hands, extra digits, fused fingers, and duplicated limbs"
+        }
+      ],
+      "derived_from": [
+        "basic_quality",
+        "anti_cgi",
+        "anti_artificial_face_skin",
+        "anti_anatomy_errors",
+        "anti_retouching",
+        "anti_anime"
+      ]
+    }
+  ]
+}

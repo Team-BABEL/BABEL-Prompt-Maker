@@ -1,0 +1,39 @@
+{
+  "generator_id": "z_image",
+  "profile_id": "turbo",
+  "model_version": "Z-Image-Turbo",
+  "environment": "official_turbo_inference",
+  "rules": [
+    {
+      "id": "ZI-01",
+      "instruction": "Use detailed natural language while preserving the supplied visual details and relationships.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo/discussions/8"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "ZI-02",
+      "instruction": "Official Turbo inference does not use CFG or a separate negative prompt. A different pipeline is unverified.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo/discussions/8"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

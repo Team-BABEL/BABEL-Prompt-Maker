@@ -1,0 +1,39 @@
+{
+  "generator_id": "z_image",
+  "profile_id": "base",
+  "model_version": "Z-Image Base",
+  "environment": "official_base_cfg",
+  "rules": [
+    {
+      "id": "ZIB-01",
+      "instruction": "Use clear visual natural-language descriptions; preserve requested details.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "proposal",
+      "source_urls": [
+        "https://github.com/Tongyi-MAI/Z-Image"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "ZIB-02",
+      "instruction": "Official Z-Image Base supports negative prompting and CFG. Their effect depends on the selected implementation.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://github.com/Tongyi-MAI/Z-Image"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

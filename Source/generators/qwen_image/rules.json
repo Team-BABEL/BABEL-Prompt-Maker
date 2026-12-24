@@ -1,0 +1,8 @@
+{
+  "generator_id": "qwen_image",
+  "profile_id": "default",
+  "model_version": "Qwen-Image",
+  "environment": "diffusers_sdxl_cfg",
+  "rules": [],
+  "cross_model_automatic_tags": false
+}

@@ -1,0 +1,79 @@
+{
+  "generator_id": "minimax_h3",
+  "profile_id": "h3_video",
+  "model_version": "MiniMax H3",
+  "environment": "official_h3_guide",
+  "rules": [
+    {
+      "id": "H3-01",
+      "instruction": "Use three core fields integrated_multimodal_description, overall_soundscape and non_diegetic_music. Use N/A for unspecified sound or music rather than inventing them.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "H3-02",
+      "instruction": "Describe visible action in order and distinguish camera movement from subject motion. Indicate the opening and ending when provided.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "H3-03",
+      "instruction": "I2VA anchors Picture 1 to 0.00; FL2VA anchors first and final references; L2VA anchors Picture 1 to the final moment. Final time must come from user-provided duration; never invent it.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "H3-04",
+      "instruction": "Use reference labels and subject definitions only for supplied assets and their stated roles. Full-reference mode follows its distinct guide.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "H3-05",
+      "instruction": "Timeline is off by default. When enabled, use user-editable ordered shot ranges and do not invent timing.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "H3-06",
+      "instruction": "Separate negative field, local node mapping, and LoRA triggers are environment-specific and unverified.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "H3-07",
+      "instruction": "Full-reference mode uses subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music in order. Preserve source language of dialogue, lyrics and visible text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md"
+      ],
+      "status": "documented_not_generation_tested"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

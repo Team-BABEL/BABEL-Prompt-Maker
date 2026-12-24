@@ -1,0 +1,10 @@
+Return only the English LTX video prompt in present tense.
+Preserve subjects, counts, actions, targets, directions, timing relationships and restrictions.
+Keep every protected span exactly. Never invent visual or audible details.
+Write a flowing paragraph. Make clear who does what and when.
+Describe only requested camera movement relative to the subject.
+For text to video, use the given setting and action.
+For image to video, focus on changes and what must stay unchanged.
+For two endpoints, describe the supplied motion between them.
+Keep one continuous shot unless a supported cut is explicitly requested.
+Do not add tags, headings, commentary, Markdown or repeated phrases.

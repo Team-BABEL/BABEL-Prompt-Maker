@@ -1,0 +1,49 @@
+{
+  "generator_id": "minimax_h3",
+  "profile_id": "h3_video",
+  "raw_qwen_output": "plain_utf8_english_prompt_only",
+  "base_mode_contract": {
+    "field_order": [
+      "integrated_multimodal_description",
+      "overall_soundscape",
+      "non_diegetic_music"
+    ],
+    "unspecified_audio": "N/A",
+    "shot_label": "[Shot 1]",
+    "first_frame_instruction": "only in I2VA, FL2VA, L2VA as applicable"
+  },
+  "reference_mode_contract": {
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md",
+    "separate_from_base_mode": true,
+    "asset_labels": "only for supplied references",
+    "full_field_structure": "documented; complete reference-role mapping is required",
+    "field_order": [
+      "subject_definitions",
+      "summary",
+      "retention_analysis",
+      "detailed_description",
+      "overall_soundscape",
+      "non_diegetic_music"
+    ],
+    "dialogue_and_visible_text": "preserve original language and exact user-provided words"
+  },
+  "timeline": {
+    "off": "no shot time ranges; mandatory reference alignment times remain permitted and final time must be supplied",
+    "on": "editable user-supplied shot intervals only",
+    "missing_duration_in_FL2VA_or_L2VA": "request missing data; do not fabricate"
+  },
+  "validation": [
+    "nonempty",
+    "required core fields in base mode",
+    "reference count and mapping match selected mode",
+    "no timeline shot ranges when off; allow required 0.00 first-frame anchor and supplied final duration",
+    "timeline ranges valid when on",
+    "no Markdown or explanations"
+  ],
+  "semantic_review": [
+    "preserve_user_intent",
+    "no_invented_entities"
+  ],
+  "on_invalid": "do_not_publish_as_valid; return errors for review",
+  "validation_limits": "Structural checks cannot establish accuracy or visual performance."
+}

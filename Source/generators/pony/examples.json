@@ -1,0 +1,35 @@
+{
+  "generator_id": "pony",
+  "profile_id": "default",
+  "examples": [
+    {
+      "id": "positive_01",
+      "input_ko": "나무 아래서 책을 읽는 초록 목도리의 여우. 만화풍.",
+      "options": {
+        "source_tag": "source_cartoon"
+      },
+      "expected_english": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, source_cartoon, fox, green scarf, reading a book under a tree, cartoon style",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "positive_02",
+      "input_ko": "긴 검은 머리의 여성이 빨간 코트를 입고, 푸른 모자를 쓴 남성의 왼쪽에서 책을 건넨다. 비 오는 거리, 전신 구도, 가로등 불빛, 수채화풍.",
+      "options": {},
+      "expected_english": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, 1woman, long black hair, red coat, 1man, blue hat, woman handing a book to the man on her right, rainy street, full body, streetlight, watercolor style",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "negative_01",
+      "request_type": "negative",
+      "input_ko": "흐릿한 이미지는 제외",
+      "options": {
+        "negative": true
+      },
+      "expected_english": "blurry image",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

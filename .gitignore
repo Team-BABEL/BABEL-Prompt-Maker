@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+*.sqlite3
+*.db
+*.gguf
+*.ggml
+*.safetensors
+*.pt
+*.pth
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Release binaries are distributed through GitHub Releases
+*.exe
+*.dll

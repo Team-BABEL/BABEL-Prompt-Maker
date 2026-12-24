@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0-proposal",
+  "kind": "positive",
+  "default_id": "none",
+  "presets": [
+    {
+      "id": "none",
+      "name_ko": "미적용",
+      "description_ko": "프리셋을 추가하지 않습니다.",
+      "fragments": []
+    },
+    {
+      "id": "natural_realism",
+      "name_ko": "자연스러운 실사",
+      "description_ko": "자연광과 실제 재질을 살린 사진 표현입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "photorealistic photography",
+            "realistic color rendition",
+            "consistent environmental lighting",
+            "authentic material textures"
+          ],
+          "natural_language": "A realistic photograph with natural colors, consistent environmental lighting, and authentic material textures."
+        },
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "natural skin texture",
+            "subtle skin imperfections"
+          ],
+          "natural_language": "Visible people have natural skin texture and subtle imperfections."
+        }
+      ]
+    },
+    {
+      "id": "casual_smartphone",
+      "name_ko": "스마트폰 일상 사진",
+      "description_ko": "주변 조명과 편안한 일상 분위기의 스마트폰 사진입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "casual smartphone photography",
+            "everyday snapshot",
+            "available light",
+            "natural exposure",
+            "subtle sensor noise"
+          ],
+          "natural_language": "A casual smartphone snapshot in available light, with natural exposure and subtle sensor noise."
+        }
+      ]
+    },
+    {
+      "id": "raw_snapshot",
+      "name_ko": "무보정 스냅 사진",
+      "description_ko": "최소한의 보정과 자연스러운 현장감을 살린 사진입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "unprocessed snapshot",
+            "candid atmosphere",
+            "subtle digital noise",
+            "minimal post-processing"
+          ],
+          "natural_language": "An unprocessed snapshot with a candid atmosphere, subtle digital noise, and minimal post-processing."
+        }
+      ]
+    },
+    {
+      "id": "professional_portrait",
+      "name_ko": "전문 인물 사진",
+      "description_ko": "정돈된 조명과 구도의 전문 인물 사진입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "person",
+          "tags": [
+            "professional portrait photography",
+            "soft directional lighting",
+            "controlled contrast",
+            "balanced highlights"
+          ],
+          "natural_language": "Professional portrait photography with soft directional lighting, controlled contrast, and balanced highlights."
+        },
+        {
+          "id": "person",
+          "condition": "person",
+          "tags": [
+            "accurate skin tones",
+            "natural facial detail"
+          ],
+          "natural_language": "The person has accurate skin tones and natural facial detail."
+        }
+      ]
+    },
+    {
+      "id": "cinematic_realism",
+      "name_ko": "영화적 실사",
+      "description_ko": "영화 장면처럼 조명과 색감을 연출한 실사 사진입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "cinematic film still",
+            "motivated lighting",
+            "atmospheric depth",
+            "subtle film grain",
+            "cinematic color grading"
+          ],
+          "natural_language": "A realistic cinematic film still with motivated lighting, atmospheric depth, subtle film grain, and cinematic color grading."
+        }
+      ]
+    },
+    {
+      "id": "documentary",
+      "name_ko": "다큐멘터리 사진",
+      "description_ko": "현장의 주변광과 관찰하는 듯한 기록 사진입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "documentary photography",
+            "available light",
+            "observational composition",
+            "authentic environmental details",
+            "minimal post-processing"
+          ],
+          "natural_language": "Documentary photography in available light, with an observational composition, authentic environmental details, and minimal post-processing."
+        }
+      ]
+    },
+    {
+      "id": "fashion_editorial",
+      "name_ko": "패션 화보",
+      "description_ko": "의상과 조명을 강조한 잡지 화보 스타일입니다.",
+      "fragments": [
+        {
+          "id": "general",
+          "condition": "always",
+          "tags": [
+            "fashion editorial photography",
+            "sophisticated lighting",
+            "deliberate composition",
+            "detailed fabric textures",
+            "controlled highlights"
+          ],
+          "natural_language": "Fashion editorial photography with sophisticated lighting, deliberate composition, detailed fabric textures, and controlled highlights."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+SQLite 3.39.4 — The SQLite project states that SQLite deliverable source code is dedicated to the public domain. The terms of the specific bundled binary and any modifications should be verified before public distribution.
+Official source: https://www.sqlite.org/copyright.html

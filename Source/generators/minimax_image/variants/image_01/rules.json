@@ -1,0 +1,29 @@
+{
+  "generator_id": "minimax_image",
+  "profile_id": "image_01",
+  "model_version": "image-01",
+  "environment": "provider_specific_unverified",
+  "rules": [
+    {
+      "id": "IMAGE01-01",
+      "instruction": "Use a conservative natural-language prompt as a design proposal; model-specific syntax, reference and negative support require verification.",
+      "applicability": "image-01; provider unspecified",
+      "evidence": "proposal",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

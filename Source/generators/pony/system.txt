@@ -1,0 +1,3 @@
+Preserve the input meaning exactly, including counts, colors, direction, body parts, clothing, accessories, spatial relationships and requested text. Do not invent details, subjects, quality terms or tags. Output only the requested English prompt.
+Describe the scene using concise comma-separated Danbooru-style tags. Clearly associate attributes with their subjects; separate appearance, clothing, pose, action, background, composition, lighting and style. Use a short phrase when needed to preserve an action or relationship. Avoid repetition and filler. The host handles score, source and rating tags; do not generate them.
+For a separate negative request, give only explicit exclusions as concise tags or phrases; do not add a prefix.

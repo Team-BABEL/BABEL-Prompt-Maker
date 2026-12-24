@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "minimax_h3",
+  "profile_id": "h3_video",
+  "model_version": "MiniMax H3",
+  "modality": "video_audio",
+  "environment": "official_h3_guide",
+  "isolated": true,
+  "profile_inheritance": false,
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "modes": {
+    "T2VA": {
+      "images_required": 0
+    },
+    "I2VA": {
+      "images_required": 1
+    },
+    "FL2VA": {
+      "images_required": 2
+    },
+    "L2VA": {
+      "images_required": 1
+    },
+    "reference": {
+      "asset_mapping_required": true
+    }
+  },
+  "timeline": {
+    "default_enabled": false,
+    "editable": true,
+    "time_unit": "seconds",
+    "fields": [
+      "shot_id",
+      "start_seconds",
+      "end_seconds",
+      "visual_action",
+      "camera",
+      "dialogue",
+      "sound"
+    ],
+    "validation": [
+      "start >= 0",
+      "end > start",
+      "ordered; no overlap unless explicitly allowed",
+      "end <= duration if supplied"
+    ],
+    "render_only_when_enabled": true
+  },
+  "options": {
+    "negative": {
+      "capability": "unverified",
+      "default": false
+    },
+    "lora": {
+      "default": [],
+      "auto_insert": false
+    },
+    "ui_parser": {
+      "default": "none",
+      "status": "unverified"
+    }
+  },
+  "status": "design_only_no_inference",
+  "source_urls": [
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "generator_id": "minimax_h3",
+  "profile_id": "h3_video",
+  "examples": [
+    {
+      "id": "t2va_off",
+      "mode": "T2VA",
+      "timeline_enabled": false,
+      "input_ko": "제빵사가 빵을 종이봉투에 넣는다. 카메라가 천천히 다가간다.",
+      "expected_english": "integrated_multimodal_description: [Shot 1] A baker places a loaf of bread into a paper bag. The camera slowly pushes in.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "i2va_off",
+      "mode": "I2VA",
+      "timeline_enabled": false,
+      "input_ko": "첫 이미지의 인물이 창밖을 바라본다.",
+      "references": [
+        {
+          "label": "<Picture 1>",
+          "role": "first frame"
+        }
+      ],
+      "expected_english": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] The person in <Picture 1> looks out of the window.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "timeline_on",
+      "mode": "T2VA",
+      "timeline_enabled": true,
+      "input_ko": "0초부터 2초까지 문이 열리고 2초부터 4초까지 사람이 들어온다.",
+      "timeline": [
+        {
+          "shot_id": 1,
+          "start_seconds": 0,
+          "end_seconds": 2,
+          "visual_action": "The door opens."
+        },
+        {
+          "shot_id": 2,
+          "start_seconds": 2,
+          "end_seconds": 4,
+          "visual_action": "A person enters."
+        }
+      ],
+      "expected_english": "integrated_multimodal_description: [Shot 1] From 0.00 to 2.00 seconds, the door opens. [Shot 2] From 2.00 to 4.00 seconds, a person enters.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "fl2va_off",
+      "mode": "FL2VA",
+      "timeline_enabled": false,
+      "duration_seconds": 4,
+      "input_ko": "첫 이미지에서 마지막 이미지까지 4초 동안 꽃봉오리가 핀다.",
+      "references": [
+        {
+          "label": "<Picture 1>",
+          "role": "first frame"
+        },
+        {
+          "label": "<Picture 2>",
+          "role": "last frame"
+        }
+      ],
+      "expected_english": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 4.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] The flower bud in Picture 1 gradually opens into the flower shown in Picture 2.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "l2va_off",
+      "mode": "L2VA",
+      "timeline_enabled": false,
+      "duration_seconds": 4,
+      "input_ko": "4초가 끝날 때 첫 이미지의 모습이 되도록 꽃봉오리가 핀다.",
+      "references": [
+        {
+          "label": "<Picture 1>",
+          "role": "last frame"
+        }
+      ],
+      "expected_english": "How the reference pictures align with the target video — <Picture 1> (from [Shot 1]) aligns with the 4.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] A flower bud gradually opens, reaching the appearance in <Picture 1> at the end.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "reference_off",
+      "mode": "reference",
+      "timeline_enabled": false,
+      "input_ko": "첫 이미지의 인물이 걷는다.",
+      "references": [
+        {
+          "label": "<Picture 1>",
+          "role": "subject appearance"
+        }
+      ],
+      "expected_english": "subject_definitions: <Subject 1> is the person in <Picture 1>.\n\nsummary: [reference generation] <Subject 1> walks.\n\nretention_analysis: <Subject 1> (appears in [Shot 1]): fully_preserved - the appearance from <Picture 1> is retained.\n\ndetailed_description: [Shot 1] <Subject 1> walks.\n\noverall_soundscape: N/A\n\nnon_diegetic_music: N/A",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

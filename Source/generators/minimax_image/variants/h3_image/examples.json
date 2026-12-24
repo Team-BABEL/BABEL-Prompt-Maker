@@ -1,0 +1,14 @@
+{
+  "generator_id": "minimax_image",
+  "profile_id": "h3_image",
+  "examples": [
+    {
+      "id": "positive_01",
+      "input_ko": "비 내리는 창가에 놓인 파란 찻주전자, 부드러운 아침빛.",
+      "options": {},
+      "expected_english": "A blue teapot beside a rain-streaked window, in soft morning light.",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

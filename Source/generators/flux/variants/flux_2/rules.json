@@ -1,0 +1,49 @@
+{
+  "generator_id": "flux",
+  "profile_id": "flux_2",
+  "model_version": "FLUX.2; exact checkpoint required",
+  "environment": "bfl_official_version_unspecified",
+  "rules": [
+    {
+      "id": "FLUX-01",
+      "instruction": "Use clear natural-language descriptions of the requested scene and visual relationships.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://github.com/black-forest-labs/skills/blob/master/skills/flux-image-best-practices/AGENTS.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "FLUX-02",
+      "instruction": "BFL recommends positive descriptions rather than a separate negative prompt in its official workflow.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://github.com/black-forest-labs/skills/blob/master/skills/flux-image-best-practices/AGENTS.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "FLUX-03",
+      "instruction": "Diffusers FluxPipeline can use negative_prompt with true_cfg_scale greater than 1; this is pipeline-specific, distinct from embedded guidance and effectiveness is untested.",
+      "applicability": "Diffusers FluxPipeline v0.37.0; exact checkpoint compatibility to verify",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/docs/diffusers/v0.37.0/en/api/pipelines/flux"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

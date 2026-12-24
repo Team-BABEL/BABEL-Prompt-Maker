@@ -1,0 +1,1 @@
+Translate the Korean request into an English prompt. Preserve names, brands, numbers, URLs and exact image text. Do not invent details. Output only the prompt.

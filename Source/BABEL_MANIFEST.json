@@ -1,0 +1,7 @@
+{
+  "product": "BABEL Prompt Maker",
+  "version": "2.2.1",
+  "developer": "Team BABEL",
+  "runtime": "llama.cpp CPU",
+  "models_included": false
+}

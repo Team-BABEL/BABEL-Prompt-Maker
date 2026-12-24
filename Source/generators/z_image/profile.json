@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "z_image",
+  "profile_id": "default",
+  "model_version": "Z-Image-Turbo",
+  "modality": "image",
+  "environment": "official_turbo_inference",
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "isolated": true,
+  "profile_inheritance": false,
+  "options": {
+    "lora": {
+      "default": [],
+      "fields": [
+        "name",
+        "base_model",
+        "trigger",
+        "strength",
+        "source_url",
+        "verification_status"
+      ],
+      "auto_insert": false
+    },
+    "checkpoint_tags": {
+      "default": [],
+      "auto_insert": false
+    },
+    "ui_parser": {
+      "default": "none",
+      "status": "unverified",
+      "auto_insert": false
+    },
+    "negative": {
+      "default": false,
+      "capability": "unsupported_official_default",
+      "strategy": "separate_qwen_request_when_enabled_and_supported",
+      "on_unverified": "do_not_auto_enable"
+    }
+  },
+  "status": "design_only_no_inference",
+  "source_urls": [
+    "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo/discussions/8"
+  ]
+}

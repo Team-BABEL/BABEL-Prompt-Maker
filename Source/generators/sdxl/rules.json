@@ -1,0 +1,39 @@
+{
+  "generator_id": "sdxl",
+  "profile_id": "default",
+  "model_version": "SDXL base 1.0",
+  "environment": "diffusers_sdxl_cfg",
+  "rules": [
+    {
+      "id": "SDXL-01",
+      "instruction": "Use clear language or descriptors, placing the requested main subject and defining features first.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/docs/diffusers/v0.21.0/en/using-diffusers/sdxl"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "SDXL-02",
+      "instruction": "A separate negative prompt is supported in SDXL Diffusers with applicable guidance; only generate it on request.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/docs/diffusers/v0.21.0/en/using-diffusers/sdxl"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

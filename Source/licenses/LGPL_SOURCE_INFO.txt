@@ -1,0 +1,38 @@
+LGPL 구성 요소 및 소스 접근 안내
+
+BABEL Prompt Maker에는 GNU Lesser General Public License(LGPL)가 적용되는 구성 요소가 포함되어 있습니다.
+
+적용 구성 요소
+- Qt 6.12.0의 LGPL 적용 모듈
+- PySide6 6.12.0의 LGPL 적용 구성 요소
+- Shiboken6 6.12.0의 LGPL 적용 구성 요소
+각 구성 요소의 정확한 라이선스 및 저작권 고지는 프로그램에 포함된 개별 라이선스 문서를 참조하시기 바랍니다.
+
+이용자의 권리
+BPM 자체 사용자 라이선스는 LGPL에서 보장하는 다음 권리를 제한하지 않습니다.
+- LGPL 적용 구성 요소의 이용 및 수정
+- LGPL 적용 구성 요소의 복제 및 재배포
+- LGPL 적용 라이브러리의 교체
+- 해당 구성 요소의 수정 및 교체를 위한 재결합 또는 재링크
+- 수정된 구성 요소의 디버깅을 위해 허용되는 역공학
+이러한 권리는 해당 LGPL 구성 요소 및 개별 라이선스가 규정하는 범위에 적용됩니다.
+
+소스 코드 접근
+Qt 6.12.0 공식 소스 배포처: https://download.qt.io/archive/qt/6.12/6.12.0/
+PySide6 및 Shiboken6 6.12.0 공식 소스 배포처: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/
+Qt for Python 라이선스 안내: https://doc.qt.io/qtforpython-6/licenses.html
+GNU LGPL 3.0 라이선스 전문: https://www.gnu.org/licenses/lgpl-3.0.html
+
+라이브러리 수정 및 교체
+LGPL 적용 구성 요소의 수정, 교체 및 재결합에 관한 이용자의 권리는 해당 라이선스에 따라 보장됩니다.
+BPM의 자체 소스 코드와 별도로 각 LGPL 구성 요소에는 해당 구성 요소의 라이선스가 적용됩니다.
+배포 바이너리에 대응하는 소스 코드, 라이브러리 교체 방법 및 관련 설치 정보에 관한 문의는 아래 연락처를 이용해 주시기 바랍니다.
+
+라이선스 문서
+- licenses/manifest.json
+- licenses 디렉터리 내 LGPL 라이선스 전문
+- THIRD_PARTY_NOTICES.txt
+
+소스 및 라이선스 관련 문의
+kyle.m.lab96@proton.me
+Team BABEL

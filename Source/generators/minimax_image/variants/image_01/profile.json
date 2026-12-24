@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "minimax_image",
+  "profile_id": "image_01",
+  "model_version": "image-01",
+  "modality": "image",
+  "environment": "provider_specific_unverified",
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "isolated": true,
+  "profile_inheritance": false,
+  "options": {
+    "lora": {
+      "default": [],
+      "fields": [
+        "name",
+        "base_model",
+        "trigger",
+        "strength",
+        "source_url",
+        "verification_status"
+      ],
+      "auto_insert": false
+    },
+    "checkpoint_tags": {
+      "default": [],
+      "auto_insert": false
+    },
+    "ui_parser": {
+      "default": "none",
+      "status": "unverified",
+      "auto_insert": false
+    },
+    "negative": {
+      "default": false,
+      "capability": "unverified",
+      "strategy": "separate_qwen_request_when_enabled_and_supported",
+      "on_unverified": "do_not_auto_enable"
+    }
+  },
+  "status": "design_only_no_inference",
+  "source_urls": [
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+  ]
+}

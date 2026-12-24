@@ -1,0 +1,22 @@
+{
+  "generator_id": "flux",
+  "profile_id": "flux_1_dev",
+  "examples": [
+    {
+      "id": "positive_01",
+      "input_ko": "해 뜰 무렵 조용한 해변에 파란 보트 한 척.",
+      "options": {},
+      "expected_english": "A single blue boat rests on a quiet beach at sunrise.",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    },
+    {
+      "id": "positive_02",
+      "input_ko": "긴 검은 머리의 여성이 빨간 코트를 입고, 푸른 모자를 쓴 남성의 왼쪽에서 책을 건넨다. 비 오는 거리, 전신 구도, 가로등 불빛, 수채화풍.",
+      "options": {},
+      "expected_english": "A woman with long black hair, wearing a red coat, hands a book to a man in a blue hat standing to her right. They are shown full-body on a rainy street under a streetlight, in watercolor style.",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "flux",
+  "profile_id": "flux_2",
+  "model_version": "FLUX.2; exact checkpoint required",
+  "modality": "image",
+  "environment": "bfl_official_version_unspecified",
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "isolated": true,
+  "profile_inheritance": false,
+  "options": {
+    "lora": {
+      "default": [],
+      "fields": [
+        "name",
+        "base_model",
+        "trigger",
+        "strength",
+        "source_url",
+        "verification_status"
+      ],
+      "auto_insert": false
+    },
+    "checkpoint_tags": {
+      "default": [],
+      "auto_insert": false
+    },
+    "ui_parser": {
+      "default": "none",
+      "status": "unverified",
+      "auto_insert": false
+    },
+    "negative": {
+      "default": false,
+      "capability": "not_recommended_official",
+      "strategy": "separate_qwen_request_when_enabled_and_supported",
+      "on_unverified": "do_not_auto_enable"
+    }
+  },
+  "status": "design_only_no_inference",
+  "source_urls": [
+    "https://github.com/black-forest-labs/skills/blob/master/skills/flux-image-best-practices/AGENTS.md"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "generator_id": "flux",
+  "profile_id": "default",
+  "raw_qwen_output": "plain_utf8_english_prompt_only",
+  "request_types": {
+    "positive": {
+      "required": true,
+      "validator": [
+        "nonempty",
+        "no_markdown_fence",
+        "no_explanation"
+      ],
+      "semantic_review": [
+        "preserve_user_intent",
+        "no_invented_entities"
+      ]
+    },
+    "negative": {
+      "required": false,
+      "enabled_only": "user_explicit_and_environment_supported",
+      "raw_output": "separate_plain_english_prompt",
+      "when_disabled": "omit_field_entirely"
+    }
+  },
+  "host_result_contract": {
+    "positive": "string",
+    "negative": "optional string, separate request",
+    "model_id": "string",
+    "profile_id": "string"
+  },
+  "validation_limits": "Structural checks cannot prove English, translation fidelity or semantic isolation; manual review and Phase 2 inference required.",
+  "on_invalid": "do_not_publish_as_valid; return validation errors for user review",
+  "never_auto_add_cross_model_tokens": true
+}

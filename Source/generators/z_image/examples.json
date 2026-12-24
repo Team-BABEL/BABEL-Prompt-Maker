@@ -1,0 +1,14 @@
+{
+  "generator_id": "z_image",
+  "profile_id": "default",
+  "examples": [
+    {
+      "id": "positive_01",
+      "input_ko": "나무 책상 위 흰 찻잔, 왼쪽에서 들어오는 부드러운 빛.",
+      "options": {},
+      "expected_english": "A white teacup on a wooden desk, lit by soft light from the left.",
+      "comparison": "illustrative_semantic_not_exact_generation",
+      "test_status": "not_inference_tested"
+    }
+  ]
+}

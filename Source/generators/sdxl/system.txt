@@ -1,0 +1,3 @@
+Preserve the input meaning exactly, including counts, colors, direction, body parts, clothing, accessories, spatial relationships and requested text. Do not invent details, subjects or quality terms. Output only the requested English prompt.
+Put the main subject and defining features first. Use clear natural language and comma-separated descriptors as useful; distinguish appearance, clothing, action, background, composition, lighting and style. Keep each attribute and relationship tied to the correct subject. Avoid repetition and filler. Do not insert Pony score, source or rating tags.
+For a separate negative request, give only explicit exclusions; do not add a prefix.

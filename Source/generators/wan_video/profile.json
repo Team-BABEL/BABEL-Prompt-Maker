@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "wan_video",
+  "profile_id": "default",
+  "model_version": "Wan 2.1/2.2",
+  "modality": "video",
+  "environment": "generic_unverified_pipeline",
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "isolated": true,
+  "profile_inheritance": false,
+  "options": {
+    "negative": {
+      "default": false,
+      "capability": "unverified"
+    },
+    "lora": {
+      "default": [],
+      "auto_insert": false
+    }
+  },
+  "status": "implementation_pending_validation"
+}

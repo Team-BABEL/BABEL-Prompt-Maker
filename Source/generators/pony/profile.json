@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "generator_id": "pony",
+  "profile_id": "default",
+  "model_version": "Pony Diffusion V6 XL",
+  "modality": "image",
+  "environment": "local_sdxl_cfg",
+  "files": {
+    "rules": "rules.json",
+    "system": "system.txt",
+    "output": "output.json",
+    "examples": "examples.json"
+  },
+  "isolated": true,
+  "profile_inheritance": false,
+  "options": {
+    "lora": {
+      "default": [],
+      "fields": [
+        "name",
+        "base_model",
+        "trigger",
+        "strength",
+        "source_url",
+        "verification_status"
+      ],
+      "auto_insert": false
+    },
+    "checkpoint_tags": {
+      "default": [],
+      "auto_insert": false
+    },
+    "ui_parser": {
+      "default": "none",
+      "status": "unverified",
+      "auto_insert": false
+    },
+    "negative": {
+      "default": false,
+      "capability": "supported_optional",
+      "strategy": "separate_qwen_request_when_enabled_and_supported",
+      "on_unverified": "do_not_auto_enable"
+    },
+    "pony_tags": {
+      "score_prefix_default": true,
+      "source_tag": null,
+      "rating_tag": null,
+      "allowed_source": [
+        "source_pony",
+        "source_furry",
+        "source_cartoon",
+        "source_anime"
+      ],
+      "allowed_rating": [
+        "rating_safe",
+        "rating_questionable",
+        "rating_explicit"
+      ]
+    }
+  },
+  "status": "design_only_no_inference",
+  "source_urls": [
+    "https://huggingface.co/LyliaEngine/Pony_Diffusion_V6_XL/blob/14885f1c01d7723bcbf676773def286c1fd733bc/README.md"
+  ]
+}

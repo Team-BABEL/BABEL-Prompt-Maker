@@ -1,0 +1,57 @@
+{
+  "generator_id": "pony",
+  "profile_id": "default",
+  "model_version": "Pony Diffusion V6 XL",
+  "environment": "local_sdxl_cfg",
+  "rules": [
+    {
+      "id": "PONY-01",
+      "instruction": "For original V6 XL use the creator recommended score prefix; it is a training-data quality tag sequence, not a universal command.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "creator_card_mirror",
+      "source_urls": [
+        "https://huggingface.co/LyliaEngine/Pony_Diffusion_V6_XL/blob/14885f1c01d7723bcbf676773def286c1fd733bc/README.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "PONY-02",
+      "instruction": "Add source and rating tags only when explicitly selected; tags are conditioning labels, not content guarantees.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "creator_card_mirror",
+      "source_urls": [
+        "https://huggingface.co/LyliaEngine/Pony_Diffusion_V6_XL/blob/14885f1c01d7723bcbf676773def286c1fd733bc/README.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "PONY-03",
+      "instruction": "Creator describes negative prompting as usually unnecessary; a compatible SDXL CFG workflow can still expose a separate negative condition.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "creator_card_mirror",
+      "source_urls": [
+        "https://huggingface.co/LyliaEngine/Pony_Diffusion_V6_XL/blob/14885f1c01d7723bcbf676773def286c1fd733bc/README.md"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "PONY-04",
+      "instruction": "Use concise comma-separated Danbooru-style tags; use short phrases where needed to preserve relationships and attribute ownership. Do not invent content.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [],
+      "status": "design_only_no_inference"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

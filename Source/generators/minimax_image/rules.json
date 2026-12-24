@@ -1,0 +1,49 @@
+{
+  "generator_id": "minimax_image",
+  "profile_id": "default",
+  "model_version": "MiniMax-H3-Image",
+  "environment": "official_model_card_local_sglang",
+  "rules": [
+    {
+      "id": "MMI-01",
+      "instruction": "Use natural language for subject, composition, light and style; preserve exact requested image text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "MMI-02",
+      "instruction": "For edits, identify changes and what to preserve. Reference images in supplied order as <Picture N> only in the documented H3-Image workflow.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "MMI-03",
+      "instruction": "The documented local SGLang server rejects negative_prompt; other environments remain unverified.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "official_documented",
+      "source_urls": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+      ],
+      "status": "documented_not_generation_tested"
+    },
+    {
+      "id": "OPTIONS-01",
+      "instruction": "Apply explicit compatible LoRA trigger and checkpoint tags only when supplied and enabled; a UI loader or parser is separate from prompt text.",
+      "applicability": "selected profile and specified environment",
+      "evidence": "design",
+      "source_urls": [
+        "https://docs.comfy.org/built-in-nodes/LoraLoader"
+      ],
+      "status": "unverified"
+    }
+  ],
+  "cross_model_automatic_tags": false
+}

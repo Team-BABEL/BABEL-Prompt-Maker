@@ -1,0 +1,46 @@
+BABEL Prompt Maker License and Usage Policy
+
+Copyright © 2026 Team BABEL (팀 바벨탑)
+
+Article 1 — Permission to Use
+
+BABEL Prompt Maker's ("BPM") own source code is open-source software made available under the GNU General Public License Version 3 (GPL-3.0). Subject to its terms, users may install, run, use, copy, modify and redistribute BPM. Official BPM distributions are provided free of charge.
+
+Article 2 — Intellectual Property
+
+Copyright in BPM's own program code, designs, user interface, branding, corporate identity, icons and original materials belongs to Team BABEL or the respective legitimate rights holders. Rights to use BPM's own source code are granted under GPL-3.0. Rights to separately specified brand and design assets are reserved by their respective rights holders. Rights to third-party components belong to their respective legitimate rights holders.
+
+Article 3 — Modification, Redistribution and Brand Protection
+
+Users may modify and redistribute BPM source code and use it commercially under GPL-3.0. The following are not permitted:
+- Removing copyright or license notices required by GPL-3.0.
+- Distributing the program or derivatives in violation of GPL-3.0 source code provision obligations.
+- Falsely representing a modification or derivative as an official Team BABEL distribution.
+- Creating a misleading impression of Team BABEL approval, endorsement, affiliation or support.
+
+BPM's name, corporate identity, logos, brand-specific icons and separately designated brand assets are excluded from GPL-3.0. Team BABEL's prior approval is required to use those assets for identifying or commercially promoting a derivative product. This provision does not restrict attribution, factual descriptions of the project or legitimate uses permitted by applicable law. It does not impose additional restrictions on rights guaranteed by GPL-3.0 or the individual licenses of third-party components.
+
+Article 4 — Third-Party Components
+
+BPM includes open-source software and third-party components under separate licenses. Each component is governed by its own license. This policy does not restrict rights guaranteed by those licenses, including use, modification, copying, redistribution, library replacement and related reverse engineering.
+
+Article 5 — External AI Models
+
+BPM does not include or distribute external AI models or model weights. Users are responsible for reviewing and complying with the licenses and distribution conditions of external models they obtain or select. Rights in external models belong to their original creators and legitimate rights holders.
+
+Article 6 — Disclaimer of Warranty and Limitation of Liability
+
+BPM is provided AS IS. Team BABEL does not warrant program integrity, fitness for a particular purpose, continuous operation or the accuracy of generated results. To the extent permitted by applicable law, Team BABEL is not liable for data loss, system errors, infringement or other damages arising from use of the program or external models. The applicable GPL-3.0 provisions govern warranty and liability for BPM's own source code.
+
+Article 7 — Language and Interpretation
+
+This English version is provided for convenience. In the event of a discrepancy between the Korean and English versions, the Korean version prevails. In the event of conflict between this policy and GPL-3.0, the official GPL-3.0 text prevails for source code governed by GPL-3.0. Third-party components remain subject to their respective licenses.
+
+Article 8 — Contact
+
+For licenses, brand permission and other rights inquiries: kyle.m.lab96@proton.me
+
+Copyright © 2026 Team BABEL.
+Source code licensed under the GNU General Public License v3.0.
+All rights reserved for separately designated proprietary brand assets.
+Third-party components remain subject to their respective licenses.
