@@ -1,0 +1,99 @@
+name: 하드웨어 호환성 제보
+description: 하드웨어와 작동 결과 제보
+labels:
+- hardware-compatibility
+body:
+- type: markdown
+  attributes:
+    value: 개인 경로, 사용자 이름, API 키와 민감한 정보를 로그·스크린샷에서 제거하세요. 보안 취약점이나 개인정보는 공개 이슈에 게시하지 마세요.
+- type: markdown
+  attributes:
+    value: 사용자 제보는 공식 호환성 인증과 구분되며, 제보만으로 공식 목록이 자동 변경되지 않습니다.
+- type: markdown
+  attributes:
+    value: 최소·권장 사양에 근접하거나 더 낮은 시스템의 결과도 환영합니다.
+- type: input
+  id: version
+  attributes:
+    label: BABEL 버전
+- type: input
+  id: os
+  attributes:
+    label: 운영체제
+  validations:
+    required: true
+- type: input
+  id: cpu
+  attributes:
+    label: CPU
+  validations:
+    required: true
+- type: input
+  id: ram
+  attributes:
+    label: RAM 용량
+  validations:
+    required: true
+- type: input
+  id: ram_config
+  attributes:
+    label: RAM 속도 및 구성
+- type: input
+  id: gpu
+  attributes:
+    label: GPU
+- type: input
+  id: storage
+  attributes:
+    label: 저장장치 종류
+- type: input
+  id: model
+  attributes:
+    label: 사용한 언어 모델 및 양자화 형식
+  validations:
+    required: true
+- type: input
+  id: threads
+  attributes:
+    label: CPU 스레드 설정
+- type: dropdown
+  id: engine
+  attributes:
+    label: 엔진 구동 여부
+    options: &id001
+    - 정상 작동
+    - 부분적으로 작동
+    - 작동하지 않음
+    - 테스트하지 않음
+  validations:
+    required: true
+- type: dropdown
+  id: n2p
+  attributes:
+    label: N2P 작동 여부
+    options: *id001
+  validations:
+    required: true
+- type: dropdown
+  id: p2p
+  attributes:
+    label: P2P 작동 여부
+    options: *id001
+  validations:
+    required: true
+- type: input
+  id: time
+  attributes:
+    label: 추론 소요 시간
+- type: input
+  id: memory
+  attributes:
+    label: 메모리 사용량
+- type: textarea
+  id: concurrent
+  attributes:
+    label: 다른 생성형 AI 프로그램과의 동시 사용 여부
+- type: textarea
+  id: issues
+  attributes:
+    label: 오류 및 특이 사항

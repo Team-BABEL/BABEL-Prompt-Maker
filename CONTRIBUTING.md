@@ -44,6 +44,9 @@ BABEL은 생성형 AI 생태계의 접근성과 사용성을 개선하기 위한
 
 버그 제보는 [GitHub Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues)를 이용해 주세요.
 
+사용법과 설치 질문은 [토론](https://github.com/Team-BABEL/BABEL-Prompt-Maker/discussions)을 이용해 주세요. 오류, 구체적인 개선 요청과 언어 모델·하드웨어 호환성 제보는 [전용 이슈 양식](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new/choose)을 이용할 수 있습니다. 보안 취약점과 개인정보는 공개 이슈에 게시하지 말고, 로그·스크린샷에서 개인 경로, 사용자 이름, API 키 등 민감한 정보를 제거하세요. 사용자 제보는 공식 호환성 인증과 별개입니다.
+
+
 제보하기 전에 동일하거나 유사한 문제가 이미 등록되어 있는지 확인하는 것을 권장합니다.
 
 버그 제보에는 다음과 같은 정보가 포함되면 좋습니다.

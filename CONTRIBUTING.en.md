@@ -44,6 +44,9 @@ Every meaningful contribution helps improve BABEL.
 
 Please use [GitHub Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues) to report bugs.
 
+Use [Discussions](https://github.com/Team-BABEL/BABEL-Prompt-Maker/discussions) for installation and usage questions. Use the [issue forms](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new/choose) for bugs, concrete feature requests, and language model or hardware compatibility reports. Do not post security vulnerabilities or personal information in public issues; remove personal paths, usernames, API keys, and other sensitive details from logs and screenshots. Community reports are separate from official compatibility certification.
+
+
 Before submitting a report, check whether a similar issue has already been reported.
 
 A useful bug report should include:

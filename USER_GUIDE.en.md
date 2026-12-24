@@ -140,3 +140,6 @@ Data management offers **Back up user data (사용자 데이터 백업)**, **Res
 - **Is the model also GPL-3.0?** BABEL’s GPL-3.0 license is separate. Check the license of each external model.
 
 The older 1.0.0 quick-start material applies to that earlier version; use this guide for 2.2.1. For additional help, use [Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues). Remove private paths, prompts, and other sensitive information before reporting an issue.
+
+
+Use [Discussions](https://github.com/Team-BABEL/BABEL-Prompt-Maker/discussions) for installation and usage questions. Use the [issue forms](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new/choose) for bugs, concrete feature requests, and language model or hardware compatibility reports. Do not post security vulnerabilities or personal information in public issues; remove personal paths, usernames, API keys, and other sensitive details from logs and screenshots. Community reports are separate from official compatibility certification.

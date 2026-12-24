@@ -212,6 +212,9 @@ BABEL Next GEN은 차세대 프롬프트 작성 기술을 연구하기 위한 �
 
 ## 커뮤니티 및 프로젝트 기여
 
+사용법과 설치 질문은 [토론](https://github.com/Team-BABEL/BABEL-Prompt-Maker/discussions)을 이용해 주세요. 오류, 구체적인 개선 요청과 언어 모델·하드웨어 호환성 제보는 [전용 이슈 양식](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues/new/choose)을 이용할 수 있습니다. 보안 취약점과 개인정보는 공개 이슈에 게시하지 말고, 로그·스크린샷에서 개인 경로, 사용자 이름, API 키 등 민감한 정보를 제거하세요. 사용자 제보는 공식 호환성 인증과 별개입니다.
+
+
 BABEL은 다양한 형태의 커뮤니티 참여를 환영합니다.
 
 - 버그 제보

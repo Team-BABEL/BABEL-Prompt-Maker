@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest a feature or usability improvement
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Remove personal paths, usernames, API keys and other sensitive information from logs and screenshots.
+      Do not post vulnerabilities or personal information in a public issue.
+- type: textarea
+  id: suggestion
+  attributes:
+    label: Proposed feature or improvement
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Current difficulty
+- type: textarea
+  id: purpose
+  attributes:
+    label: Purpose
+- type: textarea
+  id: behavior
+  attributes:
+    label: Desired behavior
+- type: textarea
+  id: benefits
+  attributes:
+    label: Expected benefits
+- type: textarea
+  id: references
+  attributes:
+    label: Additional references

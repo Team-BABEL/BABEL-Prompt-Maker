@@ -1,0 +1,101 @@
+name: Hardware Compatibility Report
+description: Report hardware compatibility
+labels:
+- hardware-compatibility
+body:
+- type: markdown
+  attributes:
+    value: Remove personal paths, usernames, API keys and other sensitive information from logs and screenshots.
+      Do not post vulnerabilities or personal information in a public issue.
+- type: markdown
+  attributes:
+    value: Community reports are not official compatibility certification and do not automatically change the official
+      list.
+- type: markdown
+  attributes:
+    value: Reports from systems near or below the published minimum and recommended requirements are welcome.
+- type: input
+  id: version
+  attributes:
+    label: BABEL version
+- type: input
+  id: os
+  attributes:
+    label: Operating system
+  validations:
+    required: true
+- type: input
+  id: cpu
+  attributes:
+    label: CPU
+  validations:
+    required: true
+- type: input
+  id: ram
+  attributes:
+    label: RAM capacity
+  validations:
+    required: true
+- type: input
+  id: ram_config
+  attributes:
+    label: RAM speed and configuration
+- type: input
+  id: gpu
+  attributes:
+    label: GPU
+- type: input
+  id: storage
+  attributes:
+    label: Storage type
+- type: input
+  id: model
+  attributes:
+    label: Language model and quantization
+  validations:
+    required: true
+- type: input
+  id: threads
+  attributes:
+    label: CPU thread setting
+- type: dropdown
+  id: engine
+  attributes:
+    label: Engine operation
+    options: &id001
+    - Works
+    - Partially works
+    - Does not work
+    - Not tested
+  validations:
+    required: true
+- type: dropdown
+  id: n2p
+  attributes:
+    label: N2P operation
+    options: *id001
+  validations:
+    required: true
+- type: dropdown
+  id: p2p
+  attributes:
+    label: P2P operation
+    options: *id001
+  validations:
+    required: true
+- type: input
+  id: time
+  attributes:
+    label: Inference time
+- type: input
+  id: memory
+  attributes:
+    label: Memory usage
+- type: textarea
+  id: concurrent
+  attributes:
+    label: Concurrent use of other generative AI software
+- type: textarea
+  id: issues
+  attributes:
+    label: Errors and observations

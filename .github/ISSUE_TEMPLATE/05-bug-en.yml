@@ -1,0 +1,75 @@
+name: Bug Report
+description: Report a bug and how to reproduce it
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Remove personal paths, usernames, API keys and other sensitive information from logs and screenshots.
+      Do not post vulnerabilities or personal information in a public issue.
+- type: input
+  id: version
+  attributes:
+    label: BABEL version
+  validations:
+    required: true
+- type: input
+  id: os
+  attributes:
+    label: Operating system
+- type: input
+  id: cpu
+  attributes:
+    label: CPU
+- type: input
+  id: ram
+  attributes:
+    label: RAM
+- type: input
+  id: model
+  attributes:
+    label: Language model and quantization
+- type: input
+  id: profile
+  attributes:
+    label: Generation model profile
+- type: dropdown
+  id: mode
+  attributes:
+    label: Conversion mode
+    options:
+    - N2P
+    - P2P
+    - Unknown / not applicable
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem description
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+- type: textarea
+  id: logs
+  attributes:
+    label: Error messages and logs
+- type: textarea
+  id: screenshots
+  attributes:
+    label: Screenshots
+- type: textarea
+  id: additional
+  attributes:
+    label: Additional information
