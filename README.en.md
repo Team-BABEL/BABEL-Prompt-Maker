@@ -137,16 +137,12 @@ BABEL complements existing generative AI tools and workflows rather than attempt
 
 ## Installation and initial setup
 
-1. Download the latest Windows fresh installer and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases), then verify the checksum.
-2. Run the installer, select an empty installation folder, and follow its instructions.
-3. Obtain a compatible GGUF language model separately and place it in a folder of your choice. BABEL does not download models automatically.
-4. Launch BABEL. Under **설정 (Settings) → 모델 폴더 경로 (Model folder path) → 찾아보기 (Browse)**, select the folder containing the GGUF file, then choose the file under **사용 모델 (Model)**.
-5. Check the default profile, output folder and other settings as needed, then select **설정 적용 (Apply settings)**. Stop the engine before changing its active model.
-6. On the image or video prompt screen, select a generation model and profile, enter your request, and select **프롬프트 생성 (Generate prompt)**. Review the result before copying it.
+1. Download the required `BABEL_Setup_2.2.1.exe` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases) and install it in an empty folder. Downloading `SHA256SUMS.txt` and verifying integrity are optional.
+2. Separately download `Qwen3.5-4B-Q8_0.gguf` from the recommended [Qwen3.5-4B-GGUF](https://huggingface.co/lmstudio-community/Qwen3.5-4B-GGUF) page. The model is not included in the installer.
+3. In **Settings (설정)**, select the folder containing the model and the **model in use (사용 모델)**, then press **Apply settings (설정 적용)**. Stop the engine before changing its active model.
+4. Start the local engine using **OFFLINE**. When it is **ONLINE**, choose a generation model and profile and begin writing prompts.
 
-For installation warnings and checksum verification, see the [Windows security guide (Korean)](Source/WINDOWS_SECURITY_GUIDE_KR.md).
-
-Development records identify Qwen3.5 4B Q8_0 GGUF as a comparison baseline and document limited real inference cases in version 2.1.0. The recorded name is `Qwen3.5-4B-Q8_0`; the exact file and distributor cannot be tied to those tests from the available provenance or hash. Do not assume a similarly named download is the tested file. Version 2.2.1's focused validation did not include live AI inference.
+Development and performance tests used Qwen3.5-4B-Q8_0 as the baseline. We do not claim the linked distributor's file is identical to the historical test file. For other models' documented test scope, step-by-step instructions, and optional checksum verification, see the [user guide](USER_GUIDE.en.md#1-installation-and-preparation).
 
 ## Current Release
 

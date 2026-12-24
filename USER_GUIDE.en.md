@@ -6,13 +6,48 @@ This guide uses the actual Windows interface of BABEL 2.2.1. BABEL helps write *
 
 ## 1. Installation and preparation
 
-1. Download `BABEL_Setup_2.2.1.exe` and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases).
-2. Run the installer, follow its instructions, and launch BABEL. To verify the download, run `Get-FileHash -Algorithm SHA256 -LiteralPath ".\BABEL_Setup_2.2.1.exe"` in PowerShell and compare the result with the checksum file.
-3. Obtain a compatible **GGUF language model** separately. It is not included in the installer; its own distribution terms and license apply. Memory and storage needs depend on the model. CPU inference is supported and a GPU is not required. See [system requirements](README.en.md#system-requirements).
-4. Open **Settings (설정)**. Set **Model folder path (모델 폴더 경로)** to the folder containing the GGUF file, choose the file under **Model in use (사용 모델)**, and press **Apply settings (설정 적용)**. Choose the containing folder, not the file itself, for the folder path.
-5. Return to a generation screen and press **OFFLINE** at the top right to start the engine. When it says **ONLINE**, it is ready. After changing models, apply the settings and check the engine status.
+1. Download the **required** `BABEL_Setup_2.2.1.exe` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases). `SHA256SUMS.txt` is **optional**, for checking file integrity.
+2. Run the installer, choose an empty installation folder, follow its instructions, and launch BABEL.
+3. Separately download `Qwen3.5-4B-Q8_0.gguf` from the recommended model page below. The language model is not included in the installer, and BABEL does not download it automatically.
+4. Under **Settings (설정) → Model folder path (모델 폴더 경로)**, select the folder containing the GGUF file, not the file itself.
+5. Choose the file under **Model in use (사용 모델)** and press **Apply settings (설정 적용)**. Stop the engine before changing its active model.
+6. Return to a generation screen and press **OFFLINE** at the top right to start the local engine. It is ready when it says **ONLINE**.
+7. Choose **Image prompts (이미지 프롬프트)** or **Video prompts (영상 프롬프트)**, and select the target **generation model (생성 모델)** and **profile (프로파일)** for your external tool.
+8. Enter your request and press **Generate prompt (프롬프트 생성)**. See [N2P](#3-n2p-natural-language-to-prompt) and [P2P](#4-p2p-adapting-an-existing-prompt) for details.
 
-The GGUF language model writes prompt text inside BABEL. The generation model and profile select the intended target for that text. Models with similar names can have different sources; see the [reference model discussion](README.en.md#installation-and-initial-setup).
+The GGUF language model writes prompt text inside BABEL. The generation model and profile separately select the intended target for that text. External models and weights have their own licenses and distribution terms, separate from BABEL's GPL-3.0; check both the original and quantized model distributors. Memory and storage needs vary with model size. CPU inference is supported and a GPU is not required. See [system requirements](README.en.md#system-requirements).
+
+### Recommended language model
+
+| Item | Details |
+| --- | --- |
+| Model | Qwen3.5-4B (4B parameters) |
+| Format and quantization | GGUF, Q8_0 |
+| File | `Qwen3.5-4B-Q8_0.gguf` |
+| Download | [Hugging Face — Qwen3.5-4B-GGUF](https://huggingface.co/lmstudio-community/Qwen3.5-4B-GGUF) |
+
+Open **Files and versions** on the download page and select the file above. This does not claim that this distributor's file is byte-for-byte identical to the file used in earlier tests.
+
+※ BABEL development and performance tests used Qwen3.5-4B-Q8_0 as the reference model.
+
+### Other language models in test records
+
+These are the scopes documented in historical development records; they do not imply optimization for the current reference model or equivalent quality.
+
+| Model | Recorded scope and limitations |
+| --- | --- |
+| Gemma 4 E4B (4B active parameters) | The 1.2.0 records report image and image-editing inference. The quantization is not specified in those records; the MiniMax H3 video profile was placed on hold. |
+| Qwen3 4B (`Qwen3-4B-Q8_0`) | Selected as a provisional baseline after an early lightweight-model comparison. This is a historical comparison, not full validation of 2.2.1 or evidence of performance equal to the current baseline. |
+
+※ Other GGUF language models may also be usable, but correct operation and prompt conversion quality are not guaranteed. Performance and results can vary with the quantization format even for the same model.
+
+### Optional: verify installer integrity
+
+This is not required to install. If you want to verify the file, also download `SHA256SUMS.txt` from Releases. Open PowerShell in the folder containing the installer, run the command below, and compare the hash with the value in the checksum file.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\BABEL_Setup_2.2.1.exe"
+```
 
 ## 2. Interface overview
 
