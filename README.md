@@ -199,8 +199,7 @@ BABEL은 다양한 형태의 커뮤니티 참여를 환영합니다.
 
 ## 라이선스
 
-BABEL의 소스 코드는 **GNU General Public License v3.0 (GPL-3.0)**에 따라 제공됩니다.  
-*(참고: 저장소 라이선스 정책에 맞춰 `GPL-3.0-only` 또는 `GPL-3.0-or-later`로 명시해 주세요.)*
+BABEL의 소스 코드는 **GNU General Public License v3.0 (GPL-3.0)** 라이선스에 따라 제공됩니다.
 
 외부 구성 요소 및 AI 모델은 각각의 라이선스를 따릅니다. Team BABEL 브랜드, BABEL 제품 로고 및 아이콘, 벨리아 테마 리소스에는 별도의 브랜드 보호 정책이 적용됩니다.
 
