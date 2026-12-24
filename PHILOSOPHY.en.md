@@ -22,7 +22,7 @@ Our mission is to make prompt authoring more accessible while preserving the use
 
 **Think Simply. Easy Write. Easy Copy.**
 
-BABEL is not designed to create the ultimate prompt.
+BABEL does not aim to decide the user’s creative direction or provide a single correct prompt.
 
 It is designed to make the process of writing prompts easier, more accessible, and more efficient.
 

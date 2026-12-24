@@ -61,7 +61,7 @@ Establish a sustainable foundation for public development and community particip
 - [x] Implement N2P and P2P workflows
 - [x] Establish model-specific prompt profiles
 - [x] Implement prompt archive and trigger management
-- [x] Establish installer and update distribution
+- [x] Develop installer and updater components (the 2.2.1 release provides the fresh installer only)
 - [x] Conduct external user testing
 - [x] Transition the source code to GPL-3.0
 - [x] Establish a separate brand protection policy

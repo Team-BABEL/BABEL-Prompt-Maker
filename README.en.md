@@ -25,7 +25,7 @@
 
 BABEL helps users transform their natural language input into structured, model-specific prompts for image, video, and audio generation.
 
-Its purpose is not to create the ultimate prompt on behalf of the user. Instead, BABEL makes prompt authoring easier while helping users develop their own prompt-writing skills.
+BABEL does not aim to decide the user’s creative direction or provide a single correct prompt. It makes prompt authoring easier and helps users develop their own prompt-writing skills.
 
 > Your ideas. Your creativity. BABEL helps you express them.
 
@@ -94,7 +94,7 @@ BABEL operates as a dedicated **prompt authoring layer** between the user and ge
    Model-Specific Rules
             |
             v
-     Optimized Prompt
+     Model-Specific Prompt
             |
             v
    Image / Video / Audio
@@ -133,18 +133,20 @@ BABEL complements existing generative AI tools and workflows rather than attempt
 | **Application Packaging** | PyInstaller |
 | **Source Code License** | GNU GPL-3.0 |
 
-> External AI models and model weights are distributed separately and are subject to their respective licenses.
+> External language models and weights are not included in the BABEL installer. Obtain a compatible GGUF model yourself and check the original and quantized model distributors’ terms. Model licenses apply separately from the GPL-3.0 license for BABEL source code.
 
-## Installation
+## Installation and initial setup
 
-1. Visit the [Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases) page.
-2. Download the latest BABEL installer.
-3. Run the installer and follow the installation instructions.
-4. Obtain a compatible GGUF language model separately.
-5. Configure the language model within BABEL.
-6. Select a generation profile and begin authoring prompts.
+1. Download the latest Windows fresh installer and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases), then verify the checksum.
+2. Run the installer, select an empty installation folder, and follow its instructions.
+3. Obtain a compatible GGUF language model separately and place it in a folder of your choice. BABEL does not download models automatically.
+4. Launch BABEL. Under **설정 (Settings) → 모델 폴더 경로 (Model folder path) → 찾아보기 (Browse)**, select the folder containing the GGUF file, then choose the file under **사용 모델 (Model)**.
+5. Check the default profile, output folder and other settings as needed, then select **설정 적용 (Apply settings)**. Stop the engine before changing its active model.
+6. On the image or video prompt screen, select a generation model and profile, enter your request, and select **프롬프트 생성 (Generate prompt)**. Review the result before copying it.
 
-The 2.2.1 installer and SHA-256 checksum are available on the Releases page to users with access to this private repository.
+For installation warnings and checksum verification, see the [Windows security guide (Korean)](Source/WINDOWS_SECURITY_GUIDE_KR.md).
+
+Development records identify Qwen3.5 4B Q8_0 GGUF as a comparison baseline and document limited real inference cases in version 2.1.0. The recorded name is `Qwen3.5-4B-Q8_0`; the exact file and distributor cannot be tied to those tests from the available provenance or hash. Do not assume a similarly named download is the tested file. Version 2.2.1's focused validation did not include live AI inference.
 
 ## Current Release
 
@@ -154,9 +156,15 @@ Version 2.2.1 marks the beginning of BABEL's public open-source development on G
 
 ## System Requirements
 
-BABEL is designed for Windows-based local AI environments.
+| Component | Guidance |
+| :--- | :--- |
+| Operating system | Windows. The packaged inference runtime is a Windows x86-64 build; a minimum supported Windows version has not been established from the available records. |
+| CPU | Language model inference runs on the CPU. Performance and compatibility depend on the CPU and model. |
+| Memory | Allow RAM for Windows and BABEL as well as the chosen GGUF model and context. Before starting the engine, BABEL estimates available memory and may warn or stop startup; this estimate is not a guarantee. |
+| Storage | The 2.2.1 installer download is approximately 80 MiB. Allow additional space for the installed application, user data, and the separately obtained GGUF model. |
+| GPU | A dedicated GPU is not required for core prompt processing. Image and video generation tools have separate requirements. |
 
-Actual memory requirements and inference performance depend on the selected GGUF model, quantization format, CPU performance, and available system memory. A dedicated GPU is not required for BABEL's core prompt processing.
+The available records do not establish separate tested minimum or recommended specifications for BABEL itself and a particular model. RAM and storage needs vary with model size, quantization, context, and other running applications.
 
 ## Development Roadmap
 
