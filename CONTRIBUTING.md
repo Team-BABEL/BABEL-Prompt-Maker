@@ -1,358 +1,358 @@
-[한국어](CONTRIBUTING.ko.md) · [README](README.md)
+[English](CONTRIBUTING.en.md) · [README](README.md)
 
 <div align="center">
 
-# Contributing to BABEL
+# BABEL 프로젝트 기여 안내
 
 **Beyond the Limits of Prompt Engineering.**
 
 *Team BABEL*
 
-[한국어](CONTRIBUTING.ko.md) · [README](README.md) · [Development Philosophy](PHILOSOPHY.md) · [Roadmap](ROADMAP.md)
+[English](CONTRIBUTING.en.md) · [README](README.md) · [개발 철학](PHILOSOPHY.md) · [로드맵](ROADMAP.md)
 
 </div>
 
 ---
 
-## Welcome
+## 환영합니다
 
-Thank you for your interest in contributing to BABEL Prompt Maker.
+BABEL Prompt Maker 프로젝트에 관심을 가져 주셔서 감사합니다.
 
-BABEL is an independent open-source project dedicated to improving accessibility and usability within the generative AI ecosystem.
+BABEL은 생성형 AI 생태계의 접근성과 사용성을 개선하기 위한 독립 오픈소스 프로젝트입니다.
 
-We welcome contributions from developers, creators, translators, testers, researchers, and everyday users.
+개발자, 창작자, 번역 기여자, 테스터, 연구자 및 일반 사용자의 다양한 참여를 환영합니다.
 
-Programming experience is not required to contribute. Practical feedback and real-world usage experiences are equally valuable to the project's development.
+프로젝트에 기여하기 위해 반드시 프로그래밍 지식이 필요한 것은 아닙니다. 실제 사용 경험과 실질적인 피드백 역시 프로젝트 발전에 중요한 가치를 가집니다.
 
-## 1. Ways to Contribute
+## 1. 프로젝트 기여 방법
 
-| Contribution | Description |
+| 기여 분야 | 설명 |
 | :--- | :--- |
-| Bug Reports | Identify application errors and unexpected behavior |
-| Feature Suggestions | Propose new features and usability improvements |
-| Compatibility Reports | Share hardware, operating system, and language model compatibility results |
-| Model Profiles | Improve or introduce generative AI model profiles |
-| Language Support | Improve multilingual prompt processing and localization |
-| Documentation | Improve guides, explanations, and technical documentation |
-| Testing | Validate existing features, updates, and experimental functionality |
-| Code Contributions | Improve application functionality, reliability, and performance |
-| Research | Explore technologies relevant to BABEL and BABEL Next GEN |
+| 버그 제보 | 프로그램 오류 및 비정상적인 동작 제보 |
+| 기능 개선 제안 | 신규 기능 및 사용 편의성 개선 제안 |
+| 호환성 보고 | 하드웨어, 운영체제 및 언어 모델 호환성 보고 |
+| 모델 프로파일 | 생성형 AI 모델 프로파일 추가 및 개선 |
+| 언어 지원 | 다국어 프롬프트 처리 및 현지화 개선 |
+| 문서 작성 | 사용자 가이드 및 기술 문서 개선 |
+| 테스트 | 기존 기능, 업데이트 및 실험 기능 검증 |
+| 코드 기여 | 프로그램 기능, 안정성 및 성능 개선 |
+| 연구개발 | BABEL 및 BABEL Next GEN 관련 기술 연구 |
 
-Every meaningful contribution helps improve BABEL.
+모든 의미 있는 기여는 BABEL의 발전에 도움이 됩니다.
 
-## 2. Reporting Bugs
+## 2. 버그 제보
 
-Please use [GitHub Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues) to report bugs.
+버그 제보는 [GitHub Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues)를 이용해 주세요.
 
-Before submitting a report, check whether a similar issue has already been reported.
+제보하기 전에 동일하거나 유사한 문제가 이미 등록되어 있는지 확인하는 것을 권장합니다.
 
-A useful bug report should include:
+버그 제보에는 다음과 같은 정보가 포함되면 좋습니다.
 
-- BABEL version
-- Windows version
-- Steps to reproduce the issue
-- Expected behavior
-- Actual behavior
-- Relevant screenshots or error messages, if available
+- BABEL 버전
+- Windows 버전
+- 문제 재현 방법
+- 예상했던 정상 동작
+- 실제 발생한 동작
+- 관련 스크린샷 또는 오류 메시지
 
-For inference-related issues, additional information may include:
+언어 모델 추론과 관련된 문제라면 다음 정보도 도움이 됩니다.
 
-- CPU model
-- Available system memory
-- Language model name
-- GGUF quantization format
-- Selected generation profile
-- Relevant inference settings
+- CPU 모델
+- 시스템 메모리 용량
+- 사용 중인 언어 모델
+- GGUF 양자화 형식
+- 선택한 생성 모델 프로파일
+- 관련 추론 설정
 
-Please remove personal information, private prompts, credentials, and other sensitive data before submitting logs or screenshots.
+로그나 스크린샷을 제출하기 전에 개인정보, 비공개 프롬프트, 인증 정보 및 기타 민감한 정보를 제거해 주세요.
 
-### Bug Report Example
+### 버그 제보 예시
 
 ```text
-BABEL Version:
-Windows Version:
+BABEL 버전:
+Windows 버전:
 
 CPU:
 RAM:
-Language Model:
-Quantization:
-Generation Profile:
+언어 모델:
+양자화 형식:
+생성 모델 프로파일:
 
-Issue Description:
+문제 설명:
 
-Steps to Reproduce:
+재현 방법:
 1.
 2.
 3.
 
-Expected Behavior:
+예상 동작:
 
-Actual Behavior:
+실제 동작:
 
-Additional Information:
+추가 정보:
 ```
 
-Not every field is required. Provide information relevant to the reported issue.
+모든 항목을 반드시 작성할 필요는 없습니다. 발생한 문제와 관련된 정보를 제공해 주세요.
 
-## 3. Feature Suggestions
+## 3. 기능 개선 제안
 
-BABEL welcomes suggestions that improve accessibility, usability, compatibility, and practical prompt authoring workflows.
+BABEL은 접근성, 사용성, 호환성 및 실질적인 프롬프트 작성 환경을 개선할 수 있는 다양한 제안을 환영합니다.
 
-When proposing a feature, consider describing:
+기능을 제안할 때는 다음과 같은 내용을 설명해 주시면 도움이 됩니다.
 
-- The problem you are experiencing
-- The proposed feature or improvement
-- How it would benefit users
-- Relevant use cases
-- Potential limitations or implementation considerations
+- 현재 겪고 있는 불편함
+- 제안하는 기능 또는 개선 방향
+- 사용자에게 제공할 수 있는 이점
+- 실제 활용 사례
+- 예상되는 제약이나 고려 사항
 
-Technical implementation knowledge is not required.
+기술적인 구현 방법을 알고 있을 필요는 없습니다.
 
-Feature suggestions will be evaluated according to their practical value, technical feasibility, maintenance requirements, and consistency with BABEL's development philosophy.
+기능 제안은 실질적인 사용자 가치, 기술적 실현 가능성, 유지보수 부담 및 BABEL의 개발 철학과의 일치 여부를 고려하여 검토합니다.
 
-Submitting a suggestion does not guarantee its implementation.
+제안된 모든 기능의 구현을 보장하지는 않습니다.
 
-## 4. Hardware and Compatibility Reports
+## 4. 하드웨어 및 호환성 보고
 
-BABEL is designed to operate across different Windows-based computing environments.
+BABEL은 다양한 Windows 기반 컴퓨팅 환경에서 작동할 수 있도록 개발됩니다.
 
-Community compatibility reports help identify issues that may not appear within Team BABEL's existing testing environments.
+커뮤니티의 호환성 보고는 Team BABEL의 기존 테스트 환경에서 발견하기 어려운 문제를 확인하는 데 도움이 됩니다.
 
-Useful reports may include:
+다음과 같은 호환성 보고를 환영합니다.
 
-- AMD and Intel CPU compatibility
-- Different system memory configurations
-- Windows version compatibility
-- Display resolution and DPI scaling
-- Language model compatibility
-- Inference performance
-- Installation and update behavior
+- AMD 및 Intel CPU 호환성
+- 다양한 시스템 메모리 구성
+- Windows 버전별 호환성
+- 디스플레이 해상도 및 DPI 배율
+- 언어 모델 호환성
+- 추론 성능
+- 설치 및 업데이트 동작
 
-Successful compatibility reports are also welcome.
+정상적으로 작동하는 환경에 대한 보고도 환영합니다.
 
-Knowing that BABEL operates correctly in a particular environment is valuable even when no issue is encountered.
+문제가 발생하지 않았더라도 특정 환경에서 정상적으로 작동한다는 정보는 중요한 검증 자료입니다.
 
-## 5. Generative AI Model Profiles
+## 5. 생성형 AI 모델 프로파일
 
-BABEL uses dedicated profiles to adapt prompts to different generative AI models.
+BABEL은 생성형 AI 모델별 특성에 맞춰 프롬프트를 변환하기 위한 전용 프로파일을 사용합니다.
 
-Contributors may propose:
+다음과 같은 기여가 가능합니다.
 
-- New image generation model profiles
-- New video generation model profiles
-- New audio generation model profiles
-- Improvements to existing prompt conversion rules
-- Model-specific prompt structures
-- Corrections to outdated model behavior
-- Compatibility improvements for updated model versions
+- 신규 이미지 생성 모델 프로파일
+- 신규 영상 생성 모델 프로파일
+- 신규 오디오 생성 모델 프로파일
+- 기존 프롬프트 변환 규칙 개선
+- 모델별 프롬프트 구조 개선
+- 오래된 모델 동작에 대한 규칙 수정
+- 신규 모델 버전에 대한 호환성 개선
 
-Where possible, profile contributions should include:
+가능하다면 프로파일 기여에 다음 정보를 포함해 주세요.
 
-- Target model name and version
-- Relevant official documentation or technical references
-- Example input and output prompts
-- Practical testing results
-- Known limitations
+- 대상 모델 이름 및 버전
+- 관련 공식 문서 또는 기술 자료
+- 입력 및 출력 프롬프트 예시
+- 실제 테스트 결과
+- 알려진 제약 사항
 
-Profile development should prioritize accurate intent preservation and meaningful compatibility rather than unnecessary prompt expansion.
+프로파일 개발은 불필요한 프롬프트 확장보다 사용자 의도의 정확한 보존과 실질적인 모델 호환성을 우선합니다.
 
-## 6. Language Support and Localization
+## 6. 언어 지원 및 현지화
 
-Language accessibility is a fundamental part of BABEL's mission.
+언어 접근성은 BABEL의 근본적인 개발 목적입니다.
 
-Contributors can help expand BABEL's accessibility through:
+다음과 같은 활동을 통해 BABEL의 언어 접근성 개선에 기여할 수 있습니다.
 
-- Multilingual prompt conversion testing
-- Language-specific evaluation examples
-- Identification of translation and interpretation errors
-- User interface localization
-- Documentation translation
-- Improvements to language-specific expressions
+- 다국어 프롬프트 변환 테스트
+- 언어별 평가 예시 제공
+- 번역 및 의미 해석 오류 제보
+- 사용자 인터페이스 현지화
+- 문서 번역
+- 언어별 표현 방식 개선
 
-Native speakers and users familiar with local linguistic conventions are particularly valuable to this effort.
+해당 언어의 원어민이나 실제 언어 사용 환경에 익숙한 사용자의 참여는 특히 중요합니다.
 
-Language contributions should preserve the meaning and intent of the original content rather than rely exclusively on literal translation.
+언어 관련 기여는 단순한 직역보다 원문의 의미와 의도를 보존하는 것을 우선합니다.
 
-## 7. Documentation Contributions
+## 7. 문서 기여
 
-Clear documentation is essential to making BABEL accessible.
+이해하기 쉬운 문서는 BABEL의 접근성을 높이는 중요한 요소입니다.
 
-Documentation contributions may include:
+다음과 같은 문서 기여를 환영합니다.
 
-- Installation guides
-- User guides
-- Troubleshooting documentation
-- Language model configuration guides
-- Generation profile documentation
-- Technical documentation
-- Frequently asked questions
-- Translations
+- 설치 가이드
+- 사용자 가이드
+- 문제 해결 문서
+- 언어 모델 설정 가이드
+- 생성 모델 프로파일 문서
+- 기술 문서
+- 자주 묻는 질문
+- 문서 번역
 
-Documentation should remain accurate, understandable, and accessible to users with different levels of technical experience.
+문서는 정확하고 이해하기 쉬워야 하며, 서로 다른 수준의 기술 지식을 가진 사용자가 활용할 수 있도록 작성하는 것을 권장합니다.
 
-Experimental or planned features should be clearly distinguished from currently available functionality.
+실험 기능이나 개발 예정 기능은 현재 사용 가능한 기능과 명확하게 구분해 주세요.
 
-## 8. Code Contributions
+## 8. 코드 기여
 
-Code contributions are welcome.
+BABEL은 다양한 코드 기여를 환영합니다.
 
-For substantial architectural changes or major new features, opening a GitHub Issue before implementation is encouraged.
+대규모 아키텍처 변경이나 주요 신규 기능의 경우 구현 전에 GitHub Issues를 통해 개발 방향을 논의하는 것을 권장합니다.
 
-### General Workflow
+### 일반적인 기여 절차
 
-1. Fork the repository.
-2. Create a dedicated development branch.
-3. Implement the proposed changes.
-4. Test the affected functionality.
-5. Document relevant changes.
-6. Submit a pull request.
+1. 저장소를 Fork합니다.
+2. 별도의 개발 브랜치를 생성합니다.
+3. 제안하는 변경 사항을 구현합니다.
+4. 영향을 받는 기능을 테스트합니다.
+5. 관련 변경 사항을 문서화합니다.
+6. Pull Request를 제출합니다.
 
-### Development Guidelines
+### 개발 지침
 
-Contributions should:
+코드 기여 시 다음 사항을 고려해 주세요.
 
-- Preserve existing functionality wherever possible.
-- Follow the existing project architecture and coding conventions.
-- Avoid unnecessary dependencies.
-- Maintain compatibility with local CPU-based inference.
-- Respect the separation between inference, prompt processing, profiles, and the user interface.
-- Include relevant documentation or testing information.
-- Avoid unrelated changes within the same pull request.
+- 가능한 범위에서 기존 기능을 유지합니다.
+- 기존 프로젝트 아키텍처와 코드 작성 방식을 따릅니다.
+- 불필요한 외부 의존성을 추가하지 않습니다.
+- 로컬 CPU 기반 추론 환경과의 호환성을 유지합니다.
+- 추론 엔진, 프롬프트 처리, 프로파일 및 사용자 인터페이스의 역할 분리를 존중합니다.
+- 관련 문서 또는 테스트 정보를 제공합니다.
+- 하나의 Pull Request에 관련 없는 변경 사항을 불필요하게 포함하지 않습니다.
 
-Large changes may be divided into smaller, independently reviewable contributions.
+규모가 큰 변경은 독립적으로 검토할 수 있는 작은 단위로 나누는 것을 권장합니다.
 
-### AI-Assisted Development
+### AI 기반 개발 도구 활용
 
-AI-assisted development tools are welcome.
+AI 기반 개발 보조 도구의 활용을 환영합니다.
 
-Contributors remain responsible for understanding, reviewing, and testing submitted changes.
+기여자는 제출하는 변경 사항을 이해하고 검토하며 테스트할 책임을 가집니다.
 
-AI-generated contributions must meet the same quality, licensing, and compatibility requirements as other contributions.
+AI를 활용하여 작성한 코드에도 다른 기여와 동일한 품질, 라이선스 및 호환성 기준이 적용됩니다.
 
-## 9. Pull Requests
+## 9. Pull Request
 
-A pull request should clearly describe:
+Pull Request에는 다음 내용을 명확하게 설명해 주세요.
 
-- The purpose of the change
-- The issue or limitation being addressed
-- The affected functionality
-- Relevant implementation decisions
-- Testing performed
-- Known limitations, if any
+- 변경 목적
+- 해결하려는 문제 또는 제약
+- 영향을 받는 기능
+- 주요 구현상의 결정
+- 수행한 테스트
+- 알려진 제약 사항
 
-### Pull Request Example
+### Pull Request 예시
 
 ```text
-Summary:
+변경 요약:
 
-Related Issue:
+관련 Issue:
 
-Changes:
+변경 사항:
 
-Testing Performed:
+수행한 테스트:
 
-Compatibility Considerations:
+호환성 고려 사항:
 
-Known Limitations:
+알려진 제약 사항:
 ```
 
-Team BABEL may request revisions, additional testing, or clarification before accepting a contribution.
+Team BABEL은 기여를 반영하기 전에 수정, 추가 테스트 또는 설명을 요청할 수 있습니다.
 
-Contributions may be accepted, revised, deferred, or declined according to the project's technical requirements and development direction.
+기여 내용은 프로젝트의 기술적 요구 사항과 개발 방향에 따라 반영, 수정, 보류 또는 반려될 수 있습니다.
 
-## 10. BABEL Next GEN Contributions
+## 10. BABEL Next GEN 기여
 
-BABEL Next GEN explores experimental and next-generation prompt authoring technologies.
+BABEL Next GEN은 실험적인 기술과 차세대 프롬프트 작성 기술을 연구하는 프로젝트입니다.
 
-Research contributions may include:
+다음과 같은 연구 기여를 환영합니다.
 
-- Local language model evaluation
-- Thinking-based prompt processing
-- Multimodal inference
-- Image-to-Prompt research
-- Alternative language model architectures
-- CPU inference optimization
-- Benchmarking and evaluation methodologies
+- 로컬 언어 모델 평가
+- Thinking 기반 프롬프트 처리
+- 멀티모달 추론
+- Image-to-Prompt 연구
+- 대체 언어 모델 아키텍처
+- CPU 추론 최적화
+- 벤치마크 및 평가 방법 연구
 
-Experimental contributions should clearly identify their research status, technical requirements, and known limitations.
+실험적인 기여는 연구 상태, 기술적 요구 사항 및 알려진 제약을 명확하게 설명해야 합니다.
 
-Research results should not be presented as production-ready functionality without appropriate validation.
+적절한 검증을 거치지 않은 연구 결과를 정식 제품 기능으로 소개하지 않습니다.
 
-Unsuccessful experiments and documented technical limitations are also valuable research contributions.
+실패한 실험과 기술적 한계에 대한 기록 역시 가치 있는 연구 기여입니다.
 
-## 11. Development Principles
+## 11. 개발 원칙
 
-Contributions should remain consistent with BABEL's fundamental development principles.
+프로젝트 기여는 BABEL의 근본적인 개발 원칙과 일치하는 방향을 지향합니다.
 
-| Principle | Objective |
+| 원칙 | 목표 |
 | :--- | :--- |
-| **User Intent Preservation** | Respect the user's original creative intentions |
-| **Language Accessibility** | Reduce language-related barriers |
-| **Local First** | Preserve local processing independence |
-| **CPU First** | Preserve GPU resources for generation workflows |
-| **Purpose-Built Architecture** | Focus on prompt authoring |
-| **Accessibility Before Complexity** | Maintain a practical and understandable user experience |
-| **Sustainable Development** | Balance innovation with maintainability |
+| **User Intent Preservation** | 사용자의 본래 창작 의도 존중 |
+| **Language Accessibility** | 언어 장벽 완화 |
+| **Local First** | 로컬 처리의 독립성 유지 |
+| **CPU First** | 생성 작업을 위한 GPU 자원 확보 |
+| **Purpose-Built Architecture** | 프롬프트 작성이라는 목적에 집중 |
+| **Accessibility Before Complexity** | 이해하기 쉽고 실용적인 사용자 경험 유지 |
+| **Sustainable Development** | 기술 혁신과 유지보수 사이의 균형 |
 
-BABEL is designed to assist users, not to replace their creative judgment.
+BABEL은 사용자의 창작 판단을 대신하는 것이 아니라 사용자를 돕기 위해 개발됩니다.
 
-For additional information, see [Development Philosophy](PHILOSOPHY.md) and [Development Roadmap](ROADMAP.md).
+자세한 내용은 [개발 철학](PHILOSOPHY.md) 및 [개발 로드맵](ROADMAP.md)을 참고해 주세요.
 
-## 12. Licensing and Intellectual Property
+## 12. 라이선스 및 지식재산권
 
-BABEL's source code is distributed under the GNU General Public License v3.0.
+BABEL의 소스 코드는 GNU General Public License v3.0에 따라 배포됩니다.
 
-By submitting a contribution intended for inclusion in BABEL's source code, contributors agree that their contribution may be distributed under the project's applicable source code license.
+BABEL의 소스 코드에 반영할 목적으로 기여를 제출하는 경우, 기여자는 해당 기여 내용이 프로젝트에 적용되는 소스 코드 라이선스에 따라 배포되는 것에 동의합니다.
 
-Contributors should only submit material they have the right to contribute.
+기여자는 자신에게 기여할 권리가 있는 자료만 제출해야 합니다.
 
-Third-party code, documentation, assets, and other resources must comply with their respective licenses and attribution requirements.
+외부 코드, 문서, 이미지 및 기타 리소스는 각각의 라이선스와 저작권 고지 조건을 준수해야 합니다.
 
-External AI models and model weights remain subject to their respective licenses.
+외부 AI 모델 및 가중치는 각 모델의 라이선스를 따릅니다.
 
-Team BABEL branding, BABEL product logos and icons, and Velia theme assets are governed by a separate brand protection policy.
+Team BABEL 브랜드, BABEL 제품 로고 및 아이콘, 벨리아 테마 리소스에는 별도의 브랜드 보호 정책이 적용됩니다.
 
-Please refer to the repository's license files and third-party notices for further information.
+자세한 내용은 저장소 내 라이선스 문서 및 제3자 고지를 참고해 주세요.
 
-## 13. Security and Privacy
+## 13. 보안 및 개인정보 보호
 
-Please do not publicly disclose:
+다음과 같은 정보를 공개적으로 게시하지 않도록 주의해 주세요.
 
-- Personal or sensitive user information
-- Credentials, API keys, or access tokens
-- Private prompts or user-generated content without permission
-- Sensitive security vulnerability details before responsible disclosure
+- 개인정보 및 민감한 사용자 정보
+- 인증 정보, API 키 및 접근 토큰
+- 허가받지 않은 비공개 프롬프트 및 사용자 생성 콘텐츠
+- 책임 있는 공개 절차를 거치지 않은 민감한 보안 취약점 정보
 
-Potential security vulnerabilities should be reported privately to Team BABEL through the project's designated contact channel.
+보안 취약점이 의심되는 경우 프로젝트에서 지정한 연락 수단을 통해 Team BABEL에 비공개로 제보해 주세요.
 
-## 14. Community Conduct
+## 14. 커뮤니티 행동 지침
 
-BABEL aims to maintain a constructive and welcoming development environment.
+BABEL은 건설적이고 개방적인 개발 환경을 지향합니다.
 
-Participants are expected to:
+커뮤니티 참여자에게 다음 사항을 권장합니다.
 
-- Treat other community members respectfully.
-- Provide constructive feedback.
-- Respect different levels of technical experience.
-- Focus discussions on relevant project topics.
-- Avoid harassment, personal attacks, and discriminatory behavior.
-- Respect the privacy and intellectual property of others.
+- 다른 커뮤니티 구성원을 존중합니다.
+- 건설적인 피드백을 제공합니다.
+- 서로 다른 수준의 기술적 경험을 존중합니다.
+- 프로젝트와 관련된 주제를 중심으로 논의합니다.
+- 괴롭힘, 인신공격 및 차별적 행동을 지양합니다.
+- 다른 사람의 개인정보와 지식재산권을 존중합니다.
 
-Technical disagreements are a natural part of development. They should be addressed through constructive discussion and practical evidence.
+기술적인 의견 차이는 개발 과정에서 자연스럽게 발생할 수 있습니다. 건설적인 논의와 실질적인 근거를 통해 해결하는 것을 지향합니다.
 
-## 15. Contribution Recognition
+## 15. 기여자 인정
 
-Team BABEL values both technical and non-technical contributions.
+Team BABEL은 기술적 기여와 비기술적 기여를 모두 중요하게 생각합니다.
 
-Development, testing, documentation, localization, research, design, and practical feedback all contribute to the project's progress.
+개발, 테스트, 문서 작성, 현지화, 연구, 디자인 및 실제 사용 경험에 기반한 피드백은 모두 프로젝트 발전에 기여합니다.
 
-Contributors may be acknowledged through repository contribution records, release notes, project documentation, or other appropriate project credits.
+기여자는 저장소 기여 기록, 릴리스 노트, 프로젝트 문서 또는 기타 적절한 프로젝트 크레딧을 통해 소개될 수 있습니다.
 
 ---
 
 <div align="center">
 
-**Every meaningful contribution matters.**
+**모든 의미 있는 기여는 가치가 있습니다.**
 
 **Think Simply. Easy Write. Easy Copy.**
 

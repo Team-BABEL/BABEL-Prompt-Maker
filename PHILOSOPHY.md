@@ -1,188 +1,188 @@
-[한국어](PHILOSOPHY.ko.md) · [README](README.md)
+[English](PHILOSOPHY.en.md) · [README](README.md)
 
-# BABEL — Development Philosophy
+# BABEL — 개발 철학
 
 **Beyond the Limits of Prompt Engineering.**
 
 Developed by Team BABEL
 
-[한국어](PHILOSOPHY.ko.md) · [README](README.md)
+[English](PHILOSOPHY.en.md) · [README](README.md)
 
 ---
 
-## 1. Our Mission
+## 1. 우리의 사명
 
-BABEL exists to reduce the barriers between human creativity and generative AI.
+BABEL은 인간의 창의성과 생성형 AI 사이에 존재하는 진입장벽을 줄이기 위해 존재합니다.
 
-Language proficiency, technical knowledge, hardware resources, and familiarity with model-specific prompt engineering should not unnecessarily restrict creative expression.
+언어 능력, 기술적 지식, 하드웨어 자원, 모델별 프롬프트 엔지니어링에 대한 이해도가 사용자의 창작 가능성을 불필요하게 제한해서는 안 됩니다.
 
-Our mission is to make prompt authoring more accessible while preserving the user's creative independence.
+우리의 사명은 사용자의 창작 독립성을 유지하면서 프롬프트 작성의 접근성을 높이는 것입니다.
 
-## 2. Make Prompt Authoring Easier
+## 2. 프롬프트 작성을 더욱 쉽게
 
 **Think Simply. Easy Write. Easy Copy.**
 
-BABEL is not designed to create the ultimate prompt.
+BABEL은 최고의 프롬프트를 대신 만들어 주기 위해 개발된 프로그램이 아닙니다.
 
-It is designed to make the process of writing prompts easier, more accessible, and more efficient.
+프롬프트 작성 과정을 더욱 쉽고 편리하며 효율적으로 만들기 위해 개발된 프로그램입니다.
 
-The quality of a prompt depends on the user's intentions, the target model, and the desired result. BABEL does not impose its own definition of creative quality.
+프롬프트의 품질은 사용자의 의도, 대상 모델, 원하는 결과에 따라 달라집니다. BABEL은 창작물의 품질에 대한 자체적인 기준을 사용자에게 강요하지 않습니다.
 
-Instead, it helps users communicate their intentions through appropriate language, structure, and model-specific expressions.
+대신 적절한 언어, 구조, 모델별 표현 방식을 통해 사용자가 자신의 의도를 전달할 수 있도록 돕습니다.
 
-## 3. Creativity Belongs to the User
+## 3. 창작의 주체는 사용자
 
-The user is the creator. BABEL is the assistant.
+사용자는 창작자이며, BABEL은 보조 도구입니다.
 
-BABEL follows three fundamental principles:
+BABEL은 다음 세 가지 원칙을 따릅니다.
 
-- Preserve the user's original creative intent.
+- 사용자의 본래 창작 의도를 보존합니다.
 
-- Avoid introducing unsolicited creative elements.
+- 사용자가 요청하지 않은 창작 요소를 임의로 추가하지 않습니다.
 
-- Respect the user's control over the final prompt.
+- 최종 프롬프트에 대한 사용자의 결정권을 존중합니다.
 
-BABEL should assist users in expressing their ideas rather than deciding what they should create.
+BABEL은 사용자가 무엇을 창작해야 하는지 결정하는 것이 아니라, 사용자가 원하는 것을 표현할 수 있도록 돕습니다.
 
-## 4. Language Should Not Be a Barrier
+## 4. 언어는 장벽이 되어서는 안 됩니다
 
-Generative AI has developed within an ecosystem where English is widely used for prompts, documentation, and technical resources.
+생성형 AI는 프롬프트, 문서, 기술 자료에서 영어가 널리 사용되는 생태계를 중심으로 발전해 왔습니다.
 
-This creates additional challenges for non-English-speaking users, regardless of their creative abilities.
+이는 비영어권 사용자에게 창작 능력과는 별개의 어려움을 발생시킵니다.
 
-BABEL was developed with these users in mind.
+BABEL은 이러한 사용자를 고려하여 개발되었습니다.
 
-Korean serves as the initial foundation for BABEL's language accessibility efforts. Expanding support to additional languages is a natural extension of its original mission.
+한국어는 BABEL의 언어 접근성 개선을 위한 출발점입니다. 다양한 비영어권 언어로 지원 범위를 확대하는 것은 기존 개발 목적의 자연스러운 확장입니다.
 
-We believe that creative ability should not be measured by English proficiency.
+우리는 창작 능력이 영어 능력으로 평가되어서는 안 된다고 생각합니다.
 
-## 5. Learn While Creating
+## 5. 창작하면서 배우기
 
-Accessibility should not come at the expense of personal development.
+접근성 개선이 사용자의 역량 발전을 저해해서는 안 됩니다.
 
-BABEL aims to help users improve their own prompt-writing skills through practical experience.
+BABEL은 사용자가 실제 활용 경험을 통해 스스로 프롬프트 작성 능력을 발전시킬 수 있도록 돕는 것을 목표로 합니다.
 
-By reviewing, modifying, and comparing converted prompts, users can develop a better understanding of:
+사용자는 변환된 프롬프트를 검토하고 수정하며 비교하는 과정에서 다음과 같은 지식을 축적할 수 있습니다.
 
-- Prompt structures and expressions
+- 프롬프트의 구조와 표현 방식
 
-- Model-specific authoring conventions
+- 생성 모델별 프롬프트 작성 규칙
 
-- The relationship between natural language and generated content
+- 자연어와 생성 결과 사이의 관계
 
-- The effects of prompt modifications on generation results
+- 프롬프트 수정이 생성 결과에 미치는 영향
 
-BABEL should support independent creators rather than encourage unnecessary dependence on automated prompt generation.
+BABEL은 자동 프롬프트 생성에 대한 불필요한 의존성을 높이는 것이 아니라, 사용자가 더욱 독립적인 창작자로 발전할 수 있도록 돕습니다.
 
-## 6. Our Position in the Generative AI Ecosystem
+## 6. 생성형 AI 생태계에서의 위치
 
-BABEL operates as a dedicated prompt authoring layer.
+BABEL은 전용 프롬프트 작성 보조 계층으로 기능합니다.
 
 ```text
-Human Creativity
-       |
-       v
-Natural Language / Existing Prompt
-       |
-       v
-BABEL Prompt Maker
-       |
-       v
-Model-Specific Prompt
-       |
-       v
-Generative AI Workflow
+       인간의 창의성
+             |
+             v
+   자연어 / 기존 프롬프트
+             |
+             v
+     BABEL Prompt Maker
+             |
+             v
+   모델에 적합한 프롬프트
+             |
+             v
+     생성형 AI 워크플로우
 ```
 
-BABEL complements existing generative AI technologies.
+BABEL은 기존 생성형 AI 기술을 보완합니다.
 
-It does not seek to replace generation models, workflow execution environments, general-purpose AI assistants, or local language model platforms.
+생성 모델, 워크플로우 실행 환경, 범용 AI 비서, 로컬 언어 모델 플랫폼을 대체하는 것을 목표로 하지 않습니다.
 
-Its responsibility is to improve the connection between users and these technologies.
+BABEL의 역할은 사용자와 이러한 기술 사이의 연결을 개선하는 것입니다.
 
-## 7. Local First
+## 7. Local First — 로컬 우선
 
-BABEL prioritizes local AI processing.
+BABEL은 로컬 AI 처리를 우선합니다.
 
-Core prompt authoring should not depend on recurring subscriptions, external AI APIs, or remote inference services.
+핵심 프롬프트 작성 기능은 정기 구독료, 외부 AI API, 원격 추론 서비스에 의존하지 않는 방향으로 설계됩니다.
 
-Local processing allows users to retain greater control over their creative data, computing resources, and working environment.
+로컬 처리를 통해 사용자는 자신의 창작 데이터, 컴퓨팅 자원, 작업 환경에 대한 통제권을 유지할 수 있습니다.
 
-## 8. CPU First
+## 8. CPU First — CPU 우선
 
-BABEL is designed around CPU-based language model inference.
+BABEL은 CPU 기반 언어 모델 추론을 중심으로 설계되었습니다.
 
-Many local generative AI workflows already require substantial GPU resources. A prompt authoring assistant should not unnecessarily compete with the generation process for those resources.
+많은 로컬 생성형 AI 작업에는 상당한 GPU 자원이 필요합니다. 프롬프트 작성 보조 프로그램이 실제 생성 작업과 불필요하게 자원을 경쟁해서는 안 됩니다.
 
-BABEL therefore prioritizes CPU inference, leaving GPU and VRAM resources available for the user's primary creative tasks.
+따라서 BABEL은 CPU 추론을 우선하여 GPU와 VRAM을 사용자의 본래 창작 작업에 활용할 수 있도록 합니다.
 
-Hardware efficiency is part of accessibility.
+하드웨어 자원의 효율적인 활용 역시 접근성의 일부입니다.
 
-## 9. Purpose-Built Architecture
+## 9. 목적 중심 아키텍처
 
-BABEL is a specialized application, not a general-purpose AI platform.
+BABEL은 범용 AI 플랫폼이 아닌 특정 목적에 특화된 프로그램입니다.
 
-Development decisions prioritize:
+개발 과정에서는 다음과 같은 요소를 우선합니다.
 
-- Accuracy of prompt conversion
+- 프롬프트 변환 정확도
 
-- Preservation of user intent
+- 사용자 의도 보존
 
-- Model-specific compatibility
+- 생성 모델별 호환성
 
-- Efficient inference
+- 효율적인 추론
 
-- Practical usability
+- 실질적인 사용 편의성
 
-- Sustainable maintenance
+- 지속 가능한 유지보수
 
-Larger language models and more complex architectures are not automatically considered better solutions.
+더 큰 언어 모델이나 더 복잡한 아키텍처가 반드시 더 좋은 해결책이라고 생각하지 않습니다.
 
-Technology should be evaluated according to its effectiveness within BABEL's intended purpose.
+기술은 BABEL의 개발 목적에 얼마나 효과적으로 기여하는지를 기준으로 평가합니다.
 
-## 10. Complexity Inside, Simplicity Outside
+## 10. 내부는 복잡하게, 사용은 단순하게
 
-Advanced technology should simplify the user's experience.
+발전된 기술은 사용자의 경험을 더욱 단순하게 만들어야 합니다.
 
-The complexity of language model inference, prompt processing, and model-specific rules should be managed within the application wherever practical.
+언어 모델 추론, 프롬프트 처리, 모델별 작성 규칙의 복잡성은 가능한 범위에서 프로그램 내부에서 처리합니다.
 
-New features should provide meaningful benefits without introducing unnecessary complexity.
+새로운 기능은 불필요한 복잡성을 추가하지 않으면서 실질적인 가치를 제공해야 합니다.
 
-Simplicity is a deliberate design decision, not an absence of technical capability.
+단순함은 기술력의 부재가 아니라 의도적인 설계 선택입니다.
 
-## 11. Sustainable Development
+## 11. 지속 가능한 개발
 
-BABEL follows a development approach that separates stable product development from experimental research.
+BABEL은 안정적인 제품 개발과 실험적인 연구개발을 분리하는 개발 방식을 지향합니다.
 
-### BABEL — Product Development
+### BABEL — 제품 개발
 
-The primary application focuses on reliability, accessibility, compatibility, usability, and continuous improvement.
+기존 프로그램의 안정성, 접근성, 호환성, 사용성 및 지속적인 개선에 집중합니다.
 
-### BABEL Next GEN — Research & Development
+### BABEL Next GEN — 연구개발
 
-Next GEN explores emerging technologies and alternative approaches to prompt authoring.
+새로운 기술과 차세대 프롬프트 작성 방식을 연구합니다.
 
-Experimental technologies are evaluated independently before being considered for integration into the primary application.
+실험적인 기술은 독립적으로 검증한 후 기존 프로그램에 반영하는 것을 검토합니다.
 
-Innovation should not unnecessarily compromise the stability of existing workflows.
+기술 혁신이 기존 작업 환경의 안정성을 불필요하게 저해해서는 안 됩니다.
 
-## 12. Open Source and Community
+## 12. 오픈소스와 커뮤니티
 
-BABEL embraces open-source development as a means of improving transparency, accessibility, and long-term sustainability.
+BABEL은 투명성, 접근성, 장기적인 지속 가능성을 높이기 위한 방법으로 오픈소스 개발을 지향합니다.
 
-Community feedback, testing, documentation, language support, model profiles, and technical contributions are valuable parts of the project's development.
+커뮤니티의 피드백, 테스트, 문서 작성, 언어 지원, 생성 모델 프로파일 및 기술적 기여는 프로젝트 발전의 중요한 요소입니다.
 
-The project welcomes improvements that remain consistent with its fundamental purpose and design principles.
+BABEL의 근본적인 개발 목적과 설계 원칙에 부합하는 다양한 개선과 기여를 환영합니다.
 
 ---
 
-## Our Vision
+## 우리의 비전
 
-A generative AI ecosystem where language and technical barriers no longer unnecessarily limit creative expression.
+언어와 기술적 장벽이 인간의 창작 가능성을 불필요하게 제한하지 않는 생성형 AI 생태계.
 
-BABEL does not seek to replace human creativity.
+BABEL은 인간의 창의성을 대체하려 하지 않습니다.
 
-It seeks to make human creativity easier to express.
+인간의 창의성을 더욱 쉽게 표현할 수 있도록 돕고자 합니다.
 
 **Think Simply. Easy Write. Easy Copy.**
 

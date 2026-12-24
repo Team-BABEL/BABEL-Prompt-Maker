@@ -1,362 +1,360 @@
-[한국어](ROADMAP.ko.md) · [README](README.md)
+[English](ROADMAP.en.md) · [README](README.md)
 
 <div align="center">
 
-# BABEL — Development Roadmap
+# BABEL — 개발 로드맵
 
 **Beyond the Limits of Prompt Engineering.**
 
 *Developed by Team BABEL*
 
-[한국어](ROADMAP.ko.md) · [README](README.md) · [Development Philosophy](PHILOSOPHY.md)
+[English](ROADMAP.en.md) · [README](README.md) · [개발 철학](PHILOSOPHY.md)
 
 </div>
 
 ---
 
-## Overview
+## 개요
 
-BABEL follows two complementary development tracks:
+BABEL은 두 가지 상호 보완적인 개발 방향을 중심으로 발전합니다.
 
-- **BABEL — Product Development:** Continuous improvement of accessibility, usability, compatibility, and reliability.
-- **BABEL Next GEN — Research & Development:** Exploration and validation of next-generation prompt authoring technologies.
+- **BABEL — 제품 개발:** 접근성, 사용성, 호환성 및 안정성의 지속적인 개선
+- **BABEL Next GEN — 연구개발:** 차세대 프롬프트 작성 기술의 탐색 및 검증
 
-This approach allows BABEL to continue improving its existing product while independently exploring new technologies without unnecessarily compromising the stability of established workflows.
+이러한 개발 구조를 통해 기존 제품과 작업 환경의 안정성을 유지하면서 새로운 기술을 독립적으로 연구하고 검증할 수 있습니다.
 
 ```text
-                    Team BABEL
-                        |
-          +-------------+-------------+
-          |                           |
-        BABEL                  BABEL Next GEN
-   Product Development       Research & Development
-          |                           |
-   Accessibility               Next-Generation LLMs
-   Language Support            Thinking Architecture
-   Model Profiles              Multimodal Processing
-   User Experience             Image-to-Prompt
-   Reliability                 Alternative Architectures
-          |                           |
-          |                    Technical Validation
-          |                           |
-          +<---- Validated Technology-+
-          |
-   Continuous Development
+                     Team BABEL
+                         |
+           +-------------+-------------+
+           |                           |
+         BABEL                  BABEL Next GEN
+       제품 개발                    연구개발
+           |                           |
+        접근성                    차세대 언어 모델
+        언어 지원                  Thinking 구조
+        모델 프로파일              멀티모달 처리
+        사용자 경험                Image-to-Prompt
+        안정성                    대체 모델 아키텍처
+           |                           |
+           |                        기술 검증
+           |                           |
+           +<------ 검증된 기술 반영 ---+
+           |
+       지속적인 개발
 ```
 
-This roadmap describes development objectives and research directions rather than fixed release commitments.
+본 로드맵은 확정된 출시 일정보다는 프로젝트의 개발 목표와 연구 방향을 제시합니다.
 
 ---
 
-# Track A — BABEL Product Development
+# Track A — BABEL 제품 개발
 
-## Phase 1 — Open-Source Foundation
+## Phase 1 — 오픈소스 기반 구축
 
-**Status: In Progress**
+**상태: 진행 중**
 
-Establish a sustainable foundation for public development and community participation.
+공개 개발과 커뮤니티 참여를 위한 지속 가능한 기반을 구축합니다.
 
-- [x] Establish the core application architecture
-- [x] Develop local CPU-based inference
-- [x] Implement N2P and P2P workflows
-- [x] Establish model-specific prompt profiles
-- [x] Implement prompt archive and trigger management
-- [x] Establish installer and update distribution
-- [x] Conduct external user testing
-- [x] Transition the source code to GPL-3.0
-- [x] Establish a separate brand protection policy
-- [ ] Publish the public GitHub repository
-- [ ] Publish the initial open-source release
-- [ ] Establish public documentation and project website
-- [ ] Establish community feedback and contribution channels
+- [x] 핵심 프로그램 아키텍처 구축
+- [x] 로컬 CPU 기반 추론 구현
+- [x] N2P 및 P2P 작업 방식 구현
+- [x] 생성 모델별 프롬프트 프로파일 구축
+- [x] 프롬프트 보관함 및 트리거 관리 구현
+- [x] 설치기 및 업데이트 배포 체계 구축
+- [x] 외부 사용자 테스트 진행
+- [x] 소스 코드 GPL-3.0 전환
+- [x] 별도의 브랜드 보호 정책 수립
+- [ ] GitHub 공개 저장소 구축
+- [ ] 최초 오픈소스 릴리스 공개
+- [ ] 공개 문서 및 프로젝트 웹사이트 구축
+- [ ] 커뮤니티 피드백 및 기여 환경 구축
 
-Version 2.2.1 serves as the foundation for BABEL's public open-source development.
+2.2.1은 BABEL의 공개 오픈소스 개발을 위한 기반 버전입니다.
 
-## Phase 2 — Local Model Accessibility
+## Phase 2 — 로컬 언어 모델 접근성 개선
 
-**Status: Planned**
+**상태: 개발 예정**
 
-Reduce the initial configuration barriers associated with local language models.
+로컬 언어 모델을 처음 사용하는 과정에서 발생하는 설정 및 접근성 문제를 줄입니다.
 
-### Recommended Model Download
+### 권장 모델 다운로드
 
-- Provide a curated selection of language models validated by Team BABEL
-- Provide model information, quantization formats, and resource requirements
-- Provide links to official model repositories
-- Simplify compatible GGUF model acquisition
-- Provide download progress and status information
-- Support model registration after download
-- Preserve existing manual model registration
+- Team BABEL이 검증한 언어 모델 목록 제공
+- 모델 정보, 양자화 형식 및 자원 요구 사항 안내
+- 공식 모델 저장소 연결
+- 호환되는 GGUF 모델 다운로드 과정 간소화
+- 다운로드 진행률 및 상태 표시
+- 다운로드 이후 모델 등록 지원
+- 기존 수동 모델 등록 방식 유지
 
-BABEL will continue to respect external model licenses and will not unnecessarily bundle model weights with the application.
+BABEL은 외부 모델의 라이선스를 존중하며, 프로그램 설치기에 모델 가중치를 불필요하게 포함하지 않습니다.
 
-The objective is to simplify access to compatible models, not to become a general-purpose model management platform.
+이 기능의 목적은 호환 모델에 대한 접근성을 높이는 것이며, 범용 언어 모델 관리 플랫폼으로 발전하는 것이 아닙니다.
 
-## Phase 3 — Global Language Accessibility
+## Phase 3 — 글로벌 언어 접근성 확대
 
-**Status: Planned**
+**상태: 개발 예정**
 
-Expand BABEL beyond its initial Korean-language foundation.
+한국어를 기반으로 시작한 BABEL의 언어 지원 범위를 확대합니다.
 
-Language accessibility is a fundamental part of BABEL's mission, not an optional secondary feature.
+언어 접근성은 부가적인 편의 기능이 아니라 BABEL의 근본적인 개발 목적입니다.
 
-### Development Objectives
+### 개발 목표
 
-- Expand natural language input support
-- Improve multilingual intent preservation
-- Validate N2P and P2P conversion across supported languages
-- Evaluate language-specific expressions and contextual differences
-- Expand multilingual user interface support
-- Expand translated documentation and user guides
-- Establish language-specific evaluation datasets
-- Support community-assisted localization
+- 자연어 입력 지원 언어 확대
+- 다국어 사용자 의도 보존 능력 개선
+- 지원 언어별 N2P 및 P2P 변환 검증
+- 언어별 표현 방식과 문맥 차이 평가
+- 다국어 사용자 인터페이스 지원 확대
+- 번역된 문서 및 사용자 가이드 확대
+- 언어별 평가 데이터 구축
+- 커뮤니티 참여 기반 현지화 지원
 
-Additional languages will be introduced according to technical feasibility, conversion quality, user demand, and available validation resources.
+추가 지원 언어는 기술적 실현 가능성, 변환 품질, 사용자 수요 및 검증 환경을 고려하여 결정합니다.
 
-The long-term objective is to allow users from different linguistic backgrounds to express their creative intentions without requiring advanced English proficiency.
+장기적으로 다양한 언어권의 사용자가 높은 수준의 영어 능력을 요구받지 않고 자신의 창작 의도를 표현할 수 있는 환경을 구축하는 것이 목표입니다.
 
-## Phase 4 — Generative AI Ecosystem Expansion
+## Phase 4 — 생성형 AI 생태계 대응 확대
 
-**Status: Ongoing**
+**상태: 지속 개발**
 
-Maintain and expand compatibility with the evolving generative AI ecosystem.
+발전하는 생성형 AI 생태계에 대한 호환성을 유지하고 지원 범위를 확대합니다.
 
-### Image Generation
+### 이미지 생성
 
-- Support emerging image generation models
-- Maintain existing model profiles
-- Improve model-specific prompt conversion rules
-- Validate compatibility with updated generation architectures
+- 신규 이미지 생성 모델 대응
+- 기존 모델 프로파일 유지보수
+- 모델별 프롬프트 변환 규칙 개선
+- 새로운 생성 아키텍처에 대한 호환성 검증
 
-### Video Generation
+### 영상 생성
 
-- Expand video generation model profiles
-- Improve support for different video generation workflows
-- Refine motion, temporal, and scene-related prompt structures
-- Maintain compatibility with evolving video generation models
+- 영상 생성 모델 프로파일 확대
+- 다양한 영상 생성 작업 방식 지원 개선
+- 움직임, 시간적 흐름 및 장면 관련 프롬프트 구조 개선
+- 발전하는 영상 생성 모델에 대한 호환성 유지
 
-### Audio Generation
+### 오디오 생성
 
-- Expand audio generation model profiles
-- Improve audio-specific prompt structures
-- Validate compatibility with emerging audio generation workflows
+- 오디오 생성 모델 프로파일 확대
+- 오디오 전용 프롬프트 구조 개선
+- 신규 오디오 생성 작업 방식에 대한 호환성 검증
 
-### Profile Architecture
+### 프로파일 아키텍처
 
-- Maintain modular model-specific profiles
-- Improve profile maintenance and update processes
-- Establish repeatable profile validation procedures
-- Support community contributions to model compatibility
+- 모듈화된 생성 모델별 프로파일 유지
+- 프로파일 유지보수 및 업데이트 과정 개선
+- 반복 가능한 프로파일 검증 절차 구축
+- 모델 호환성 개선을 위한 커뮤니티 기여 지원
 
-BABEL will continue to prioritize practical model compatibility rather than increasing the number of supported models without meaningful validation.
+단순히 지원 모델의 수를 늘리기보다 실질적으로 검증된 모델 호환성을 우선합니다.
 
-## Phase 5 — Reliability, Performance & User Experience
+## Phase 5 — 안정성, 성능 및 사용자 경험
 
-**Status: Ongoing**
+**상태: 지속 개발**
 
-Continuously improve the existing application based on practical usage and community feedback.
+실제 사용 경험과 커뮤니티 피드백을 기반으로 기존 프로그램을 지속적으로 개선합니다.
 
-### Reliability
+### 안정성
 
-- Bug fixes and regression prevention
-- Hardware and operating system compatibility improvements
-- Improved error handling
-- Installer and updater maintenance
-- Configuration and data preservation improvements
+- 버그 수정 및 회귀 문제 방지
+- 하드웨어 및 운영체제 호환성 개선
+- 오류 처리 개선
+- 설치기 및 업데이터 유지보수
+- 설정 및 사용자 데이터 보존 기능 개선
 
-### Performance
+### 성능
 
-- CPU inference optimization
-- Memory utilization improvements
-- Prompt processing efficiency
-- Language model compatibility evaluation
-- Reduced unnecessary resource consumption
+- CPU 추론 최적화
+- 메모리 활용 효율 개선
+- 프롬프트 처리 효율 개선
+- 언어 모델 호환성 평가
+- 불필요한 자원 소비 감소
 
-### User Experience
+### 사용자 경험
 
-- Prompt archive improvements
-- Trigger management improvements
-- Search, filtering, and organization improvements
-- Interface accessibility improvements
-- High-DPI display compatibility
-- Simplified configuration and model setup
-- Privacy-related usability improvements
+- 프롬프트 보관함 개선
+- 트리거 관리 기능 개선
+- 검색, 필터 및 정리 기능 개선
+- 사용자 인터페이스 접근성 개선
+- 고해상도 및 DPI 배율 호환성 개선
+- 초기 설정 및 모델 등록 과정 간소화
+- 개인정보 보호 관련 사용 편의성 개선
 
-New features will be evaluated according to their practical value and consistency with BABEL's development philosophy.
+새로운 기능은 실질적인 사용자 가치와 BABEL의 개발 철학에 부합하는지를 기준으로 평가합니다.
 
 ---
 
 # Track B — BABEL Next GEN
 
-**Status: Research Initiative**
+**상태: 연구개발 프로젝트**
 
-BABEL Next GEN is an independent research and development initiative focused on exploring future prompt authoring technologies.
+BABEL Next GEN은 차세대 프롬프트 작성 기술을 탐색하기 위한 독립적인 연구개발 프로젝트입니다.
 
-Next GEN is not a replacement for the existing BABEL application.
+Next GEN은 기존 BABEL을 대체하기 위한 프로젝트가 아닙니다.
 
-Its purpose is to evaluate emerging technologies in an isolated research environment and identify improvements that can provide meaningful benefits to future versions of BABEL.
+새로운 기술을 독립적인 연구 환경에서 평가하고, 향후 BABEL에 실질적인 가치를 제공할 수 있는 기술을 발굴하는 것을 목적으로 합니다.
 
-## Research 01 — Next-Generation Language Models
+## Research 01 — 차세대 언어 모델
 
-Evaluate emerging local language models for specialized prompt authoring tasks.
+프롬프트 작성에 특화된 작업을 대상으로 새로운 로컬 언어 모델을 평가합니다.
 
-### Research Objectives
+### 연구 목표
 
-- Evaluate future Qwen model generations, including Qwen4 when suitable models become available
-- Prioritize model sizes suitable for practical local CPU inference
-- Compare conversion accuracy against the established reference model
-- Evaluate multilingual comprehension and intent preservation
-- Evaluate quantization formats
-- Measure inference speed and memory requirements
-- Assess compatibility with the existing inference architecture
+- 적합한 모델이 공개될 경우 Qwen4를 포함한 차세대 Qwen 모델 평가
+- 실용적인 로컬 CPU 추론이 가능한 모델 규모 우선 검토
+- 기존 기준 모델 대비 프롬프트 변환 정확도 비교
+- 다국어 이해 및 사용자 의도 보존 능력 평가
+- 양자화 형식별 성능 평가
+- 추론 속도 및 메모리 요구량 측정
+- 기존 추론 아키텍처와의 호환성 검토
 
-The existing Qwen3.5-4B-Q8_0 reference model serves as an established comparison baseline.
+기존 Qwen3.5-4B-Q8_0 기준 모델을 비교 평가의 기준으로 활용합니다.
 
-Model size alone will not determine adoption.
+모델의 규모만으로 도입 여부를 결정하지 않으며, 실제 프롬프트 작성 작업에서 의미 있는 개선을 제공해야 합니다.
 
-New models must demonstrate meaningful improvements in practical prompt authoring performance.
+## Research 02 — Thinking 아키텍처
 
-## Research 02 — Thinking Architecture
+추론 기반 프롬프트 처리 방식을 연구합니다.
 
-Investigate reasoning-assisted prompt processing.
+### 연구 목표
 
-### Research Objectives
+- 복잡한 사용자 설명에 대한 해석 능력 개선
+- 추론을 활용한 사용자 의도 보존 능력 평가
+- 생성 모델별 프롬프트 구성 계획 연구
+- 내부 추론 과정과 최종 프롬프트 출력 분리
+- 불필요한 추론 토큰 최소화
+- 처리 지연 및 CPU 자원 요구량 평가
+- 추론 기반 변환과 직접 변환 방식 비교
 
-- Improve interpretation of complex user descriptions
-- Evaluate reasoning-assisted intent preservation
-- Investigate model-specific prompt planning
-- Separate internal reasoning from final prompt output
-- Minimize unnecessary reasoning tokens
-- Evaluate processing latency and CPU resource requirements
-- Compare reasoning-assisted conversion against direct conversion
+기존 대형 언어 모델 실험을 통해 추론 능력과 실용적인 CPU 추론 성능 사이의 균형이 중요하다는 점을 확인했습니다.
 
-Previous experiments with larger language models have demonstrated the importance of balancing reasoning capability with practical CPU inference performance.
+Thinking 기반 처리는 추가적인 연산 요구량을 정당화할 수 있는 실질적인 개선이 검증된 경우 제품 반영을 검토합니다.
 
-Thinking-based processing will only be considered for product integration when its benefits justify the additional computational requirements.
+## Research 03 — 멀티모달 및 Image-to-Prompt
 
-## Research 03 — Multimodal & Image-to-Prompt
+멀티모달 프롬프트 작성과 이미지 기반 입력 처리 방식을 연구합니다.
 
-Investigate multimodal prompt authoring and image-based input processing.
+### 연구 목표
 
-### Research Objectives
+- 로컬 멀티모달 언어 모델 평가
+- CPU 기반 이미지 인코딩 연구
+- 시각적 구도, 피사체, 조명 및 환경 특성 해석
+- 시각 정보를 구조화된 프롬프트로 변환
+- Image-to-Prompt 작업 방식 연구
+- 이미지 참조와 자연어 지시의 결합
+- 생성 모델별 프로파일과의 호환성 평가
+- 메모리 요구량 및 처리 성능 측정
 
-- Evaluate local multimodal language models
-- Investigate CPU-based visual encoding
-- Interpret visual composition, subjects, lighting, and environmental characteristics
-- Convert visual information into structured prompts
-- Investigate Image-to-Prompt workflows
-- Combine image references with natural language instructions
-- Evaluate compatibility with model-specific profiles
-- Measure memory requirements and processing performance
+연구 목적은 이미지 생성 엔진을 개발하는 것이 아닙니다.
 
-The objective is not to develop an image generation engine.
+사용자가 기존 생성형 AI 모델에 자신의 창작 의도를 전달할 수 있는 방법을 확대하는 것입니다.
 
-It is to expand the ways in which users can communicate creative intentions to existing generative AI models.
+## Research 04 — 대체 언어 모델 아키텍처
 
-## Research 04 — Alternative Language Model Architectures
+현재 Qwen 기반의 기준 아키텍처를 넘어 다양한 언어 모델을 연구합니다.
 
-Expand research beyond the current Qwen-based reference architecture.
+### 연구 목표
 
-### Research Objectives
+- Mistral 및 기타 적합한 로컬 언어 모델 평가
+- 아키텍처별 프롬프트 템플릿 연구
+- 토큰화 및 출력 종료 동작 평가
+- 구조화된 출력의 호환성 개선
+- 다국어 처리 성능 평가
+- 프롬프트 변환 정확도 비교
+- 재사용 가능한 모델 어댑터 인터페이스 연구
 
-- Evaluate Mistral and other suitable local language models
-- Investigate architecture-specific prompt templates
-- Evaluate tokenization and output termination behavior
-- Improve structured output compatibility
-- Evaluate multilingual performance
-- Compare prompt conversion accuracy
-- Investigate reusable model adapter interfaces
+새로운 아키텍처는 범용 벤치마크 성능만으로 도입하지 않으며, BABEL의 실제 사용 목적에 맞춰 독립적으로 평가합니다.
 
-Alternative architectures will be evaluated independently rather than adopted solely because of their general-purpose benchmark performance.
+## Research 05 — 차세대 CPU 추론
 
-## Research 05 — Next-Generation CPU Inference
+고급 기능을 연구하면서도 BABEL의 CPU 중심 설계 철학을 유지합니다.
 
-Maintain BABEL's CPU-first philosophy while exploring more advanced capabilities.
+### 연구 목표
 
-### Research Objectives
+- 새로운 CPU 추론 최적화 기술 평가
+- 효율적인 양자화 전략 연구
+- 메모리 활용 효율 개선
+- 불필요한 토큰 생성 감소
+- 아키텍처별 성능 특성 평가
+- 실용적인 멀티모달 추론 요구 사항 연구
+- GPU 집약적인 생성 작업 환경과의 공존 유지
 
-- Evaluate emerging CPU inference optimizations
-- Investigate efficient quantization strategies
-- Improve memory efficiency
-- Reduce unnecessary token generation
-- Evaluate architecture-specific performance characteristics
-- Investigate practical multimodal inference requirements
-- Maintain coexistence with GPU-intensive generation workflows
-
-Advanced functionality should not unnecessarily compromise the hardware accessibility that defines BABEL.
+고급 기능의 도입이 BABEL의 핵심 가치인 하드웨어 접근성을 불필요하게 저해해서는 안 됩니다.
 
 ---
 
-# Research-to-Product Integration
+# 연구 기술의 제품 반영 절차
 
-Experimental technologies must pass practical validation before being considered for integration into the primary application.
+실험적인 기술은 기존 제품에 반영하기 전에 실질적인 검증 절차를 거칩니다.
 
 ```text
-Technology Identification
-          |
-          v
-Feasibility Evaluation
-          |
-          v
-Isolated Research
-          |
-          v
-Prototype Development
-          |
-          v
-Performance & Accuracy Evaluation
-          |
-          v
-Practical Workflow Validation
-          |
-          v
-Compatibility & Regression Evaluation
-          |
-          v
-Product Integration Decision
+연구 대상 기술 선정
+         |
+         v
+기술적 실현 가능성 평가
+         |
+         v
+독립적인 연구 환경 구축
+         |
+         v
+프로토타입 개발
+         |
+         v
+성능 및 정확도 평가
+         |
+         v
+실제 작업 환경 검증
+         |
+         v
+호환성 및 회귀 문제 평가
+         |
+         v
+제품 반영 여부 결정
 ```
 
-Research outcomes that do not meet practical requirements may be documented, deferred, or reconsidered when improved technologies become available.
+실용적인 요구 사항을 충족하지 못한 연구 결과는 기록하거나 보류하고, 향상된 기술이 등장했을 때 재검토할 수 있습니다.
 
-Successful research does not automatically guarantee immediate product integration.
+연구에 성공했다고 해서 해당 기술이 즉시 기존 제품에 반영되는 것은 아닙니다.
 
 ---
 
-# Development Principles
+# 개발 원칙
 
-All development and research activities are guided by the following principles.
+모든 제품 개발 및 연구개발 활동은 다음 원칙을 따릅니다.
 
-| Principle | Objective |
+| 원칙 | 목표 |
 | :--- | :--- |
-| **Language Accessibility** | Reduce language-related barriers to generative AI |
-| **User Intent Preservation** | Respect the user's original creative intentions |
-| **Local First** | Maintain independence from external inference services |
-| **CPU First** | Preserve GPU resources for primary generation workflows |
-| **Purpose-Built Architecture** | Prioritize specialized prompt authoring capabilities |
-| **Modular Development** | Enable sustainable maintenance and expansion |
-| **Validation First** | Evaluate technologies through practical testing |
-| **User Experience** | Keep advanced technology accessible and usable |
-| **Sustainable Development** | Balance innovation with product reliability |
+| **Language Accessibility** | 생성형 AI 활용 과정의 언어 장벽 완화 |
+| **User Intent Preservation** | 사용자의 본래 창작 의도 존중 |
+| **Local First** | 외부 추론 서비스에 대한 독립성 유지 |
+| **CPU First** | 실제 생성 작업을 위한 GPU 자원 확보 |
+| **Purpose-Built Architecture** | 프롬프트 작성에 특화된 기능 우선 |
+| **Modular Development** | 지속 가능한 유지보수 및 확장 |
+| **Validation First** | 실질적인 테스트를 통한 기술 평가 |
+| **User Experience** | 고급 기술의 접근성 및 사용성 유지 |
+| **Sustainable Development** | 기술 혁신과 제품 안정성 사이의 균형 |
 
 ---
 
-# Community-Driven Development
+# 커뮤니티 기반 개발
 
-BABEL's roadmap will continue to evolve through practical usage, technical research, and community participation.
+BABEL의 로드맵은 실제 사용 경험, 기술 연구 및 커뮤니티 참여를 통해 지속적으로 발전합니다.
 
-Community contributions may influence:
+커뮤니티의 기여는 다음과 같은 개발 방향에 영향을 줄 수 있습니다.
 
-- Language support priorities
-- Generative AI model compatibility
-- Feature development
-- Hardware compatibility
-- Documentation and localization
-- Bug fixes and usability improvements
-- Research priorities
+- 언어 지원 우선순위
+- 생성형 AI 모델 호환성
+- 신규 기능 개발
+- 하드웨어 호환성
+- 문서 작성 및 현지화
+- 버그 수정 및 사용성 개선
+- 연구개발 우선순위
 
-Development priorities may change as the generative AI ecosystem evolves.
+생성형 AI 생태계의 변화에 따라 개발 우선순위는 조정될 수 있습니다.
 
-The roadmap is a living document and will be updated throughout the project's development.
+본 로드맵은 프로젝트의 발전 과정에 따라 지속적으로 갱신되는 문서입니다.
 
 ---
 

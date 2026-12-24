@@ -1,30 +1,28 @@
-[한국어](STORY.ko.md) · [README](README.md)
+[English](STORY.en.md) · [README](README.md)
 
-# The Story Behind BABEL
+# BABEL의 시작
 
-For several people, including myself, one of the most challenging aspects of using generative AI was writing prompts.
+저를 포함한 몇몇 사람들이 생성형 AI를 사용하면서 가장 어려움을 느꼈던 부분은 프롬프트 작성이었습니다.
 
-Different models required different prompting rules, and the need to write prompts in English presented a significant barrier for us.
+모델마다 작성 규칙이 다르고, 영어로 프롬프트를 작성해야 한다는 점은 저희에게 큰 장벽이었습니다.
 
-Cloud-based AI services offered an alternative, but free-tier usage limits and concerns about our input being sent to external servers and potentially used for training, depending on the service's policies, made this approach less than ideal.
+클라우드 기반 AI 서비스를 활용하는 방법도 있었지만, 무료 사용량의 제한과 입력한 데이터가 외부 서버로 전송되어 서비스 정책에 따라 학습에 활용될 수 있다는 점 때문에 이 방법 역시 만족스럽지는 않았습니다.
 
-I searched for tools created by users who faced similar difficulties. However, most of the tools I found primarily supported English and Chinese, leaving the language barrier largely unresolved.
+저와 비슷한 어려움을 겪는 사용자들이 만든 프로그램은 없을까 찾아보기도 했습니다. 하지만 대부분 영어와 중국어를 중심으로 지원하고 있었기에 언어 장벽은 여전히 남아 있었습니다.
 
-Then, one day, I came across a short sentence in a software description mentioning that the program had been developed using Codex and Claude.
+그러던 어느 날, 한 프로그램의 소개에서 Codex와 Claude를 활용해 개발했다는 짧은 문장을 발견했습니다.
 
-That single sentence inspired me to think:
+그 한 문장을 읽고 저도 생각했습니다.
 
-**"Why not try building something myself? Just something good enough for my own use."**
+**“나도 한번 만들어 보자. 그냥 나 혼자 사용할 수 있을 정도로만.”**
 
-That was how BABEL began.
+그렇게 시작한 BABEL은 함께하는 동료들이 생기고 주변 사람들의 도움을 받으면서 지금과 같은 독립적인 소프트웨어로 발전할 수 있었습니다.
 
-With teammates joining the project and support from the people around me, BABEL gradually evolved into the standalone application it is today.
+BABEL이 모든 사용자를 만족시킬 수 있다고 약속드리지는 못합니다.
 
-We cannot promise that BABEL will satisfy every user.
+하지만 프롬프트 작성이 어렵다는 이유로 여러분의 창작을 포기하지는 않으셨으면 합니다.
 
-But we hope you will not give up on your creative ideas simply because writing prompts feels difficult.
-
-Use BABEL not merely as a tool for generating prompts, but as a tool for your creativity and growth.
+BABEL을 단순히 프롬프트를 만들어 주는 프로그램이 아니라, 여러분의 창작과 성장을 위한 도구로 사용해 주세요.
 
 **Think Simply. Easy Write. Easy Copy.**
 
