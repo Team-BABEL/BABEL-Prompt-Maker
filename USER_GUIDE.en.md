@@ -1,0 +1,91 @@
+# BABEL Prompt Maker 2.2.1 User Guide
+
+[한국어](USER_GUIDE.md) · [README](README.en.md) · [Downloads](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases)
+
+This guide uses the actual Windows interface of BABEL 2.2.1. BABEL helps write **prompts** for a separate generation tool; it does not itself create images or videos. The target generation model and the installed GGUF language model are different settings. Screenshots show the Korean interface; Korean labels are included below so you can find each control.
+
+## 1. Installation and preparation
+
+1. Download `BABEL_Setup_2.2.1.exe` and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases).
+2. Run the installer, follow its instructions, and launch BABEL. To verify the download, run `Get-FileHash -Algorithm SHA256 -LiteralPath ".\BABEL_Setup_2.2.1.exe"` in PowerShell and compare the result with the checksum file.
+3. Obtain a compatible **GGUF language model** separately. It is not included in the installer; its own distribution terms and license apply. Memory and storage needs depend on the model. CPU inference is supported and a GPU is not required. See [system requirements](README.en.md#system-requirements).
+4. Open **Settings (설정)**. Set **Model folder path (모델 폴더 경로)** to the folder containing the GGUF file, choose the file under **Model in use (사용 모델)**, and press **Apply settings (설정 적용)**. Choose the containing folder, not the file itself, for the folder path.
+5. Return to a generation screen and press **OFFLINE** at the top right to start the engine. When it says **ONLINE**, it is ready. After changing models, apply the settings and check the engine status.
+
+The GGUF language model writes prompt text inside BABEL. The generation model and profile select the intended target for that text. Models with similar names can have different sources; see the [reference model discussion](README.en.md#installation-and-initial-setup).
+
+## 2. Interface overview
+
+![BABEL 2.2.1 image prompt screen](docs/assets/guide/01-main.png)
+
+- Left: **Image prompts (이미지 프롬프트)**, **Video prompts (영상 프롬프트)**, **Prompt library (프롬프트 보관함)**, **Trigger library (트리거 보관함)**, and **Settings (설정)**.
+- Center: target **generation model (생성 모델)** and **profile (프로파일)**, work mode, input and generation button.
+- Right: generated text and recent results for the current session. Copy results or save them to the library.
+- Top: CPU and RAM indicators and local engine state. The model warning in the initial screenshot appears before a model is registered.
+
+## 3. N2P: natural language to prompt
+
+1. Choose **Image prompts (이미지 프롬프트)** or **Video prompts (영상 프롬프트)**.
+2. Select a **generation model (생성 모델)** and **profile (프로파일)** appropriate for your external tool. You can begin with `default`.
+3. Select **Natural language → prompt (자연어 → 프롬프트 (N2P))** as the work mode and describe your scene, for example `A small cabin in a misty forest, warm morning sunlight`.
+4. Make sure the engine is **ONLINE** and press **Generate prompt (프롬프트 생성)**. **Cancel generation (생성 취소)** is available during generation.
+5. Check the meaning of the result, then use **Copy prompt (프롬프트 복사)** and paste it into your generation tool. Choose **Save to library (보관함에 저장)** and enter a title to keep it.
+
+![N2P example and result](docs/assets/guide/07-result.png)
+
+Results depend on the input and model. Check for missing or added details and revise the input if needed. **Recent results (current session) (최근 생성 결과 (현재 실행))** are distinct from the library for saved prompts.
+
+## 4. P2P: adapting an existing prompt
+
+![P2P input screen](docs/assets/guide/02-p2p.png)
+
+1. On the image or video screen, choose the target **generation model** and **profile**.
+2. Set **Work mode (작업 모드)** to **Prompt → prompt (프롬프트 → 프롬프트 (P2P))**.
+3. Check **Source generation model (원본 생성 모델)** and **Source task type (원본 작업 유형)**. If you do not know the source model, the default **Auto (syntax detection only) (자동 (문법만 판별))** is available.
+4. Paste the original into the large input field and optionally enter **Additional instructions (추가 지시)** and **Negative (네거티브)**. For example, use `a cabin in a forest` and ask to add morning sunlight.
+5. Start the engine, press **Generate prompt (프롬프트 생성)**, and compare the result with the original and your request. The interface says that without a modification request, conversion preserves the original meaning.
+
+![P2P example and converted result](docs/assets/guide/08-p2p-result.png)
+
+## 5. Profiles, presets, and advanced options
+
+The **generation model** is the image or video model where the resulting prompt will be used; the **profile** selects how to write for that target. Choose the appropriate entries and inspect the result. A positive preset is optional.
+
+Expand **Advanced options · Negative / LoRA (고급 옵션 · 네거티브 / LoRA)** below the input to see negative input and presets and a trigger-word field. Negative input is enabled only for supported profiles. A trigger is a particular word or phrase used by a model, LoRA, and so on. Consult that model’s instructions and enter only what you need. BABEL does not supply that model or LoRA file.
+
+## 6. Prompt library
+
+![Prompt library](docs/assets/guide/03-library.png)
+
+Use **Save to library (보관함에 저장)** on a result and give it a title to find it later in **Prompt library (프롬프트 보관함)**. Explore the generated and external prompt tabs and use search and filters. Select an entry to load it into the generation screen, copy it, or delete it. On the external prompt tab, **Direct registration (직접 등록)** accepts a title, model, profile, type, prompt, and negative prompt; **Edit content (내용 수정)** edits an entry. Check before deleting an item.
+
+## 7. Trigger library
+
+![Trigger library](docs/assets/guide/04-triggers.png)
+
+1. Open **Trigger library (트리거 보관함) → Add (추가)**.
+2. Enter a title and **trigger text (트리거 원문)**; select the category, trigger type and model classification and add a description as needed, then save. Check that the text suits the model you use.
+3. Select an item in the list to edit or delete it.
+4. On a generation screen, expand **Advanced options · Negative / LoRA (고급 옵션 · 네거티브 / LoRA)** and use **Select saved list (저장 목록 선택)** to select a saved trigger. You can also type trigger text directly.
+
+## 8. Settings and data management
+
+![Appearance settings](docs/assets/guide/05-appearance.png)
+
+Under **Settings (설정)** you can inspect and change the model and folder, default profile, and result folder. Press **Apply settings (설정 적용)** for model settings. Appearance controls include theme and interface size.
+
+![Data management settings](docs/assets/guide/06-data.png)
+
+Data management offers **Back up user data (사용자 데이터 백업)**, **Restore user data (사용자 데이터 복원)**, and **Import data from an earlier version (이전 버전 데이터 가져오기)**. Restoring replaces current data: keep a separate backup first and review the selected file and on-screen instructions. The interface says it creates a safety backup before restoration. Backups can contain private prompts and settings, so store them securely.
+
+## 9. Troubleshooting and FAQ
+
+- **My model is missing.** Confirm the GGUF file is inside the selected model folder, choose the correct folder and model, and apply settings.
+- **E1007: engine is not connected.** Press **OFFLINE** at the top to start it, wait for **ONLINE**, and retry. Also check that the model path is valid.
+- **Startup or generation is slow.** Check model size and available computer resources, including other running work. Requirements and speed differ by model.
+- **Negative input is disabled.** Check whether the selected profile supports it.
+- **Where is the image or video?** BABEL produces prompt text. Copy it into a separate generation tool.
+- **The result is not what I intended.** Make the input more specific, check the target model and profile, and try again. Review the output yourself.
+- **Is the model also GPL-3.0?** BABEL’s GPL-3.0 license is separate. Check the license of each external model.
+
+The older 1.0.0 quick-start material applies to that earlier version; use this guide for 2.2.1. For additional help, use [Issues](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues). Remove private paths, prompts, and other sensitive information before reporting an issue.

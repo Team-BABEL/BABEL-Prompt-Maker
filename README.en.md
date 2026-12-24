@@ -6,7 +6,7 @@
 
 *Developed by Team BABEL*
 
-[한국어](README.md) · [Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases) · [Report an Issue](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues)
+[한국어](README.md) · [User guide](USER_GUIDE.en.md) · [Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases) · [Report an Issue](https://github.com/Team-BABEL/BABEL-Prompt-Maker/issues)
 
 ![Version](https://img.shields.io/badge/version-2.2.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
