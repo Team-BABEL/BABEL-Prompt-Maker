@@ -135,6 +135,41 @@ BABEL complements existing generative AI tools and workflows rather than attempt
 
 > External language models and weights are not included in the BABEL installer. Obtain a compatible GGUF model yourself and check the original and quantized model distributors’ terms. Model licenses apply separately from the GPL-3.0 license for BABEL source code.
 
+## System Requirements
+
+| Component | Minimum Requirements | Recommended Requirements |
+| --- | --- | --- |
+| Operating system | Windows 10/11 64-bit | Windows 11 64-bit |
+| AMD CPU | Ryzen 5 2600 or equivalent or better | Ryzen 7 3700X or equivalent or better |
+| Intel CPU | Core i7-8700 or equivalent or better | Core i7-10700 or equivalent or better |
+| CPU instructions | AVX2 support | AVX2 support |
+| RAM | 16 GB | 32 GB or more |
+| Free storage space | 10 GB | 20 GB or more |
+| Storage drive | HDD or SSD | SSD |
+| GPU | Not required | Not required |
+
+AMD and Intel processors may each be replaced by an equivalent or better processor. AVX2 is BABEL’s official minimum support criterion.
+
+<sub>※ Minimum and recommended requirements are estimates based on Team BABEL’s actual development and test environments and the characteristics of CPU inference. They do not represent the lowest hardware on which BABEL can run and will be updated through ongoing compatibility testing and user feedback.<br>
+※ These system requirements are based on the Qwen3.5-4B-Q8_0 model.<br>
+※ Resource needs, inference performance, and results may vary with the language model’s parameter count, quantization, and tuning.<br>
+※ Using other generative AI programs at the same time may require additional system memory.<br>
+※ BABEL uses CPU inference and does not require a separate GPU.</sub>
+
+## Development and Test Environments
+
+| System | CPU | GPU | RAM |
+| --- | --- | --- | --- |
+| Development system | AMD Ryzen 7 5800X3D | NVIDIA GeForce RTX 5070 Ti | 64 GB |
+| Test system 1 | AMD Ryzen 7 7800X3D | NVIDIA GeForce RTX 5070 Ti | 32 GB |
+| Test system 2 | Intel Core 14th Gen K Series | NVIDIA GeForce RTX 4070 SUPER | 32 GB |
+| Test system 3 | AMD Ryzen 7 9800X3D | NVIDIA GeForce RTX 5090 | 128 GB |
+| Test system 4 | AMD Ryzen 9 9950X3D | NVIDIA GeForce RTX 4090 | 96 GB |
+
+<sub>※ These systems were used by Team BABEL for development and testing.<br>
+※ GPUs are components of the listed systems and are not used for BABEL language model inference.<br>
+※ Development and test environments are separate from the minimum and recommended requirements; these high-end systems are not required to use BABEL.</sub>
+
 ## Installation and initial setup
 
 1. Download the required `BABEL_Setup_2.2.1.exe` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases) and install it in an empty folder. Downloading `SHA256SUMS.txt` and verifying integrity are optional.
@@ -149,18 +184,6 @@ Development and performance tests used Qwen3.5-4B-Q8_0 as the baseline. We do no
 **BABEL Prompt Maker 2.2.1**
 
 Version 2.2.1 marks the beginning of BABEL's public open-source development on GitHub. BABEL was already developed, tested, and distributed to external users before its public GitHub release.
-
-## System Requirements
-
-| Component | Guidance |
-| :--- | :--- |
-| Operating system | Windows. The packaged inference runtime is a Windows x86-64 build; a minimum supported Windows version has not been established from the available records. |
-| CPU | Language model inference runs on the CPU. Performance and compatibility depend on the CPU and model. |
-| Memory | Allow RAM for Windows and BABEL as well as the chosen GGUF model and context. Before starting the engine, BABEL estimates available memory and may warn or stop startup; this estimate is not a guarantee. |
-| Storage | The 2.2.1 installer download is approximately 80 MiB. Allow additional space for the installed application, user data, and the separately obtained GGUF model. |
-| GPU | A dedicated GPU is not required for core prompt processing. Image and video generation tools have separate requirements. |
-
-The available records do not establish separate tested minimum or recommended specifications for BABEL itself and a particular model. RAM and storage needs vary with model size, quantization, context, and other running applications.
 
 ## Development Roadmap
 

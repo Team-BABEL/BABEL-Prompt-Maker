@@ -4,6 +4,27 @@
 
 This guide uses the actual Windows interface of BABEL 2.2.1. BABEL helps write **prompts** for a separate generation tool; it does not itself create images or videos. The target generation model and the installed GGUF language model are different settings. Screenshots show the Korean interface; Korean labels are included below so you can find each control.
 
+## System Requirements
+
+| Component | Minimum Requirements | Recommended Requirements |
+| --- | --- | --- |
+| Operating system | Windows 10/11 64-bit | Windows 11 64-bit |
+| AMD CPU | Ryzen 5 2600 or equivalent or better | Ryzen 7 3700X or equivalent or better |
+| Intel CPU | Core i7-8700 or equivalent or better | Core i7-10700 or equivalent or better |
+| CPU instructions | AVX2 support | AVX2 support |
+| RAM | 16 GB | 32 GB or more |
+| Free storage space | 10 GB | 20 GB or more |
+| Storage drive | HDD or SSD | SSD |
+| GPU | Not required | Not required |
+
+AMD and Intel processors may each be replaced by an equivalent or better processor. AVX2 is BABEL’s official minimum support criterion.
+
+<sub>※ Minimum and recommended requirements are estimates based on Team BABEL’s actual development and test environments and the characteristics of CPU inference. They do not represent the lowest hardware on which BABEL can run and will be updated through ongoing compatibility testing and user feedback.<br>
+※ These system requirements are based on the Qwen3.5-4B-Q8_0 model.<br>
+※ Resource needs, inference performance, and results may vary with the language model’s parameter count, quantization, and tuning.<br>
+※ Using other generative AI programs at the same time may require additional system memory.<br>
+※ BABEL uses CPU inference and does not require a separate GPU.</sub>
+
 ## 1. Installation and preparation
 
 1. Download the **required** `BABEL_Setup_2.2.1.exe` from [GitHub Releases](https://github.com/Team-BABEL/BABEL-Prompt-Maker/releases). `SHA256SUMS.txt` is **optional**, for checking file integrity.
