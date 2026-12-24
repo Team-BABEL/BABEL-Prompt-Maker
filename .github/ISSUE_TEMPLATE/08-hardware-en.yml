@@ -62,7 +62,7 @@ body:
   id: engine
   attributes:
     label: Engine operation
-    options: &id001
+    options:
     - Works
     - Partially works
     - Does not work
@@ -73,14 +73,22 @@ body:
   id: n2p
   attributes:
     label: N2P operation
-    options: *id001
+    options:
+    - Works
+    - Partially works
+    - Does not work
+    - Not tested
   validations:
     required: true
 - type: dropdown
   id: p2p
   attributes:
     label: P2P operation
-    options: *id001
+    options:
+    - Works
+    - Partially works
+    - Does not work
+    - Not tested
   validations:
     required: true
 - type: input

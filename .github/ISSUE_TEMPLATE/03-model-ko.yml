@@ -50,7 +50,7 @@ body:
   id: engine
   attributes:
     label: 엔진 구동 여부
-    options: &id001
+    options:
     - 정상 작동
     - 부분적으로 작동
     - 작동하지 않음
@@ -61,14 +61,22 @@ body:
   id: n2p
   attributes:
     label: N2P 작동 여부
-    options: *id001
+    options:
+    - 정상 작동
+    - 부분적으로 작동
+    - 작동하지 않음
+    - 테스트하지 않음
   validations:
     required: true
 - type: dropdown
   id: p2p
   attributes:
     label: P2P 작동 여부
-    options: *id001
+    options:
+    - 정상 작동
+    - 부분적으로 작동
+    - 작동하지 않음
+    - 테스트하지 않음
   validations:
     required: true
 - type: textarea
