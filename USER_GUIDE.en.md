@@ -17,29 +17,24 @@ This guide uses the actual Windows interface of BABEL 2.2.1. BABEL helps write *
 
 The GGUF language model writes prompt text inside BABEL. The generation model and profile separately select the intended target for that text. External models and weights have their own licenses and distribution terms, separate from BABEL's GPL-3.0; check both the original and quantized model distributors. Memory and storage needs vary with model size. CPU inference is supported and a GPU is not required. See [system requirements](README.en.md#system-requirements).
 
-### Recommended language model
+### Recommended and compatible language models
 
-| Item | Details |
-| --- | --- |
-| Model | Qwen3.5-4B (4B parameters) |
-| Format and quantization | GGUF, Q8_0 |
-| File | `Qwen3.5-4B-Q8_0.gguf` |
-| Download | [Hugging Face — Qwen3.5-4B-GGUF](https://huggingface.co/lmstudio-community/Qwen3.5-4B-GGUF) |
+| Base model | Quantization | Classification |
+| --- | --- | --- |
+| Qwen3.5-4B | Q8_0 | Reference and recommended model |
+| Qwen3.5-9B | Q8_0 | Passed compatibility testing |
+| Gemma 4 E4B | Q8_0 | Passed compatibility testing |
+| Gemma 4 12B | Q4_K_M | Passed compatibility testing |
 
-Open **Files and versions** on the download page and select the file above. This does not claim that this distributor's file is byte-for-byte identical to the file used in earlier tests.
+The recommended GGUF file is **`Qwen3.5-4B-Q8_0.gguf`**. Open **Files and versions** at [Hugging Face — Qwen3.5-4B-GGUF](https://huggingface.co/lmstudio-community/Qwen3.5-4B-GGUF) and download that file. Files from different distributors may differ even when they have the same name.
 
 ※ BABEL development and performance tests used Qwen3.5-4B-Q8_0 as the reference model.
 
-### Other language models in test records
+※ The list shows the base model names and quantization formats of models that met Team BABEL's internal compatibility test criteria.
 
-These are the scopes documented in historical development records; they do not imply optimization for the current reference model or equivalent quality.
+※ Correct operation and prompt conversion quality are not guaranteed for GGUF language models outside the tested list.
 
-| Model | Recorded scope and limitations |
-| --- | --- |
-| Gemma 4 E4B (4B active parameters) | The 1.2.0 records report image and image-editing inference. The quantization is not specified in those records; the MiniMax H3 video profile was placed on hold. |
-| Qwen3 4B (`Qwen3-4B-Q8_0`) | Selected as a provisional baseline after an early lightweight-model comparison. This is a historical comparison, not full validation of 2.2.1 or evidence of performance equal to the current baseline. |
-
-※ Other GGUF language models may also be usable, but correct operation and prompt conversion quality are not guaranteed. Performance and results can vary with the quantization format even for the same model.
+※ Even with the same base model, compatibility, performance, and results can vary with fine-tuning, censorship reduction (such as Uncensored, Heretic, or Abliteration), quantization format, and distribution.
 
 ### Optional: verify installer integrity
 

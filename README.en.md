@@ -142,7 +142,7 @@ BABEL complements existing generative AI tools and workflows rather than attempt
 3. In **Settings (설정)**, select the folder containing the model and the **model in use (사용 모델)**, then press **Apply settings (설정 적용)**. Stop the engine before changing its active model.
 4. Start the local engine using **OFFLINE**. When it is **ONLINE**, choose a generation model and profile and begin writing prompts.
 
-Development and performance tests used Qwen3.5-4B-Q8_0 as the baseline. We do not claim the linked distributor's file is identical to the historical test file. For other models' documented test scope, step-by-step instructions, and optional checksum verification, see the [user guide](USER_GUIDE.en.md#1-installation-and-preparation).
+Development and performance tests used Qwen3.5-4B-Q8_0 as the baseline. We do not claim the linked distributor's file is identical to the historical test file. Other models that passed compatibility testing are Qwen3.5-9B Q8_0, Gemma 4 E4B Q8_0, and Gemma 4 12B Q4_K_M. Results may vary with fine-tuning, quantization, and distribution. For the full model list, step-by-step instructions, and optional checksum verification, see the [user guide](USER_GUIDE.en.md#1-installation-and-preparation).
 
 ## Current Release
 
