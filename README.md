@@ -252,4 +252,4 @@ Team BABEL은 생성형 AI 생태계의 접근성과 사용성을 개선하는 �
 
 </div>
 
-[Philosophy](PHILOSOPHY.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Brand notice](BRAND_NOTICE.txt)
+[Philosophy](PHILOSOPHY.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [개발 연대기](HISTORY.md) · [License](LICENSE) · [Brand notice](BRAND_NOTICE.txt)

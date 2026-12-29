@@ -252,4 +252,4 @@ We believe that language, technical complexity, and hardware limitations should 
 
 </div>
 
-[Philosophy](PHILOSOPHY.en.md) · [Roadmap](ROADMAP.en.md) · [Contributing](CONTRIBUTING.en.md) · [Changelog](CHANGELOG.en.md) · [License](LICENSE) · [Brand notice](BRAND_NOTICE.txt)
+[Philosophy](PHILOSOPHY.en.md) · [Roadmap](ROADMAP.en.md) · [Contributing](CONTRIBUTING.en.md) · [Changelog](CHANGELOG.en.md) · [Development History](HISTORY.en.md) · [License](LICENSE) · [Brand notice](BRAND_NOTICE.txt)
